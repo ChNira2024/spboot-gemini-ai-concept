@@ -1,0 +1,850 @@
+2026-05-09T16:07:04.303+05:30  INFO 24312 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Starting GeminiChatbotServiceApplication using Java 21.0.10 with PID 24312 (C:\EmbarkX\gemini-chat-response\gemini-chatbot-service\target\classes started by niran in C:\EmbarkX\gemini-chat-response\gemini-chatbot-service)
+2026-05-09T16:07:04.306+05:30 DEBUG 24312 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T16:07:04.307+05:30  INFO 24312 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T16:07:06.195+05:30  INFO 24312 --- [gemini-chatbot-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 817 (http)
+2026-05-09T16:07:06.212+05:30  INFO 24312 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T16:07:06.213+05:30  INFO 24312 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T16:07:06.282+05:30  INFO 24312 --- [gemini-chatbot-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T16:07:06.282+05:30  INFO 24312 --- [gemini-chatbot-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1929 ms
+2026-05-09T16:07:06.939+05:30  WARN 24312 --- [gemini-chatbot-service] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'AIController' defined in file [C:\EmbarkX\gemini-chat-response\gemini-chatbot-service\target\classes\com\niranjana\ai\gemini\controller\AIController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'qnAService': Injection of autowired dependencies failed
+2026-05-09T16:07:06.946+05:30  INFO 24312 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-05-09T16:07:06.962+05:30  INFO 24312 --- [gemini-chatbot-service] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-05-09T16:07:06.979+05:30 ERROR 24312 --- [gemini-chatbot-service] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'AIController' defined in file [C:\EmbarkX\gemini-chat-response\gemini-chatbot-service\target\classes\com\niranjana\ai\gemini\controller\AIController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'qnAService': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1228) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1194) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1130) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:991) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.14.jar:3.5.14]
+	at com.niranjana.ai.gemini.GeminiChatbotServiceApplication.main(GeminiChatbotServiceApplication.java:10) ~[classes/:na]
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'qnAService': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:515) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1459) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1708) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791) ~[spring-beans-6.2.18.jar:6.2.18]
+	... 21 common frames omitted
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'gemini.api.url' in value "${gemini.api.url}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:298) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:131) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:114) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:293) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:264) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:186) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:970) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1675) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:784) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:767) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:509) ~[spring-beans-6.2.18.jar:6.2.18]
+	... 32 common frames omitted
+
+2026-05-09T16:08:49.788+05:30  INFO 25932 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Starting GeminiChatbotServiceApplication using Java 21.0.10 with PID 25932 (C:\EmbarkX\gemini-chat-response\gemini-chatbot-service\target\classes started by niran in C:\EmbarkX\gemini-chat-response\gemini-chatbot-service)
+2026-05-09T16:08:49.789+05:30 DEBUG 25932 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T16:08:49.791+05:30  INFO 25932 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T16:08:51.513+05:30  INFO 25932 --- [gemini-chatbot-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 817 (http)
+2026-05-09T16:08:51.526+05:30  INFO 25932 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T16:08:51.526+05:30  INFO 25932 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T16:08:51.580+05:30  INFO 25932 --- [gemini-chatbot-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T16:08:51.580+05:30  INFO 25932 --- [gemini-chatbot-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1735 ms
+2026-05-09T16:08:52.256+05:30  WARN 25932 --- [gemini-chatbot-service] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'AIController' defined in file [C:\EmbarkX\gemini-chat-response\gemini-chatbot-service\target\classes\com\niranjana\ai\gemini\controller\AIController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'qnAService': Injection of autowired dependencies failed
+2026-05-09T16:08:52.264+05:30  INFO 25932 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-05-09T16:08:52.282+05:30  INFO 25932 --- [gemini-chatbot-service] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-05-09T16:08:52.312+05:30 ERROR 25932 --- [gemini-chatbot-service] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'AIController' defined in file [C:\EmbarkX\gemini-chat-response\gemini-chatbot-service\target\classes\com\niranjana\ai\gemini\controller\AIController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'qnAService': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1228) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1194) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1130) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:991) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.14.jar:3.5.14]
+	at com.niranjana.ai.gemini.GeminiChatbotServiceApplication.main(GeminiChatbotServiceApplication.java:10) ~[classes/:na]
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'qnAService': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:515) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1459) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1708) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791) ~[spring-beans-6.2.18.jar:6.2.18]
+	... 21 common frames omitted
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'GEMINI_API_KEY' in value "${GEMINI_API_KEY}" <-- "${gemini.api.key}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:298) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:131) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:114) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:293) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:264) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:186) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:970) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1675) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:784) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:767) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:509) ~[spring-beans-6.2.18.jar:6.2.18]
+	... 32 common frames omitted
+
+2026-05-09T16:09:47.328+05:30  INFO 17524 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Starting GeminiChatbotServiceApplication using Java 21.0.10 with PID 17524 (C:\EmbarkX\gemini-chat-response\gemini-chatbot-service\target\classes started by niran in C:\EmbarkX\gemini-chat-response\gemini-chatbot-service)
+2026-05-09T16:09:47.331+05:30 DEBUG 17524 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T16:09:47.331+05:30  INFO 17524 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T16:09:49.028+05:30  INFO 17524 --- [gemini-chatbot-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 817 (http)
+2026-05-09T16:09:49.042+05:30  INFO 17524 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T16:09:49.043+05:30  INFO 17524 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T16:09:49.101+05:30  INFO 17524 --- [gemini-chatbot-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T16:09:49.101+05:30  INFO 17524 --- [gemini-chatbot-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1710 ms
+2026-05-09T16:09:50.509+05:30  INFO 17524 --- [gemini-chatbot-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-05-09T16:09:50.612+05:30  INFO 17524 --- [gemini-chatbot-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 817 (http) with context path '/'
+2026-05-09T16:09:50.625+05:30  INFO 17524 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Started GeminiChatbotServiceApplication in 3.807 seconds (process running for 4.146)
+2026-05-09T16:09:50.721+05:30  WARN 17524 --- [gemini-chatbot-service] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-09T16:09:50.723+05:30  WARN 17524 --- [gemini-chatbot-service] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-09T16:13:01.441+05:30  INFO 22332 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Starting GeminiChatbotServiceApplication using Java 21.0.10 with PID 22332 (C:\EmbarkX\gemini-chat-response\gemini-chatbot-service\target\classes started by niran in C:\EmbarkX\gemini-chat-response\gemini-chatbot-service)
+2026-05-09T16:13:01.444+05:30 DEBUG 22332 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T16:13:01.445+05:30  INFO 22332 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T16:13:03.344+05:30  INFO 22332 --- [gemini-chatbot-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8117 (http)
+2026-05-09T16:13:03.357+05:30  INFO 22332 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T16:13:03.358+05:30  INFO 22332 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T16:13:03.411+05:30  INFO 22332 --- [gemini-chatbot-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T16:13:03.412+05:30  INFO 22332 --- [gemini-chatbot-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1909 ms
+2026-05-09T16:13:04.894+05:30  INFO 22332 --- [gemini-chatbot-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-05-09T16:13:04.964+05:30  INFO 22332 --- [gemini-chatbot-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8117 (http) with context path '/'
+2026-05-09T16:13:04.977+05:30  INFO 22332 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Started GeminiChatbotServiceApplication in 4.136 seconds (process running for 4.496)
+2026-05-09T16:13:05.064+05:30  WARN 22332 --- [gemini-chatbot-service] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-09T16:13:05.066+05:30  WARN 22332 --- [gemini-chatbot-service] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-09T16:13:14.256+05:30  INFO 22332 --- [gemini-chatbot-service] [http-nio-8117-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-09T16:13:14.256+05:30  INFO 22332 --- [gemini-chatbot-service] [http-nio-8117-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-09T16:13:14.256+05:30  INFO 22332 --- [gemini-chatbot-service] [http-nio-8117-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-09T16:13:14.339+05:30 ERROR 22332 --- [gemini-chatbot-service] [http-nio-8117-exec-1] c.n.a.g.e.GlobalExceptionHandler         : Unexpected error: 
+
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/question/ask.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:584) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:52) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.54.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.18.jar:6.2.18]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.54.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.54.jar:10.1.54]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.18.jar:6.2.18]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-09T16:16:28.478+05:30  INFO 20688 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Starting GeminiChatbotServiceApplication using Java 21.0.10 with PID 20688 (C:\EmbarkX\gemini-chat-response\gemini-chatbot-service\target\classes started by niran in C:\EmbarkX\gemini-chat-response\gemini-chatbot-service)
+2026-05-09T16:16:28.482+05:30 DEBUG 20688 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T16:16:28.483+05:30  INFO 20688 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T16:16:30.333+05:30  INFO 20688 --- [gemini-chatbot-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8117 (http)
+2026-05-09T16:16:30.348+05:30  INFO 20688 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T16:16:30.348+05:30  INFO 20688 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T16:16:30.410+05:30  INFO 20688 --- [gemini-chatbot-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T16:16:30.410+05:30  INFO 20688 --- [gemini-chatbot-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1866 ms
+2026-05-09T16:16:31.869+05:30  INFO 20688 --- [gemini-chatbot-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-05-09T16:16:31.943+05:30  INFO 20688 --- [gemini-chatbot-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8117 (http) with context path '/'
+2026-05-09T16:16:31.957+05:30  INFO 20688 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Started GeminiChatbotServiceApplication in 4.177 seconds (process running for 4.566)
+2026-05-09T16:16:32.049+05:30  WARN 20688 --- [gemini-chatbot-service] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-09T16:16:32.051+05:30  WARN 20688 --- [gemini-chatbot-service] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-09T16:16:32.052+05:30  INFO 20688 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : GeminiChatbotServiceApplication is started..........
+2026-05-09T16:16:42.934+05:30  INFO 20688 --- [gemini-chatbot-service] [http-nio-8117-exec-6] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-09T16:16:42.934+05:30  INFO 20688 --- [gemini-chatbot-service] [http-nio-8117-exec-6] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-09T16:16:42.937+05:30  INFO 20688 --- [gemini-chatbot-service] [http-nio-8117-exec-6] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-09T16:16:43.229+05:30  INFO 20688 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.a.g.controller.GeminiAIController    : Received question: What is Java?
+2026-05-09T16:16:43.229+05:30  INFO 20688 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.ai.gemini.service.QnAService         : Received question: What is Java?
+2026-05-09T16:16:45.020+05:30 ERROR 20688 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.ai.gemini.service.QnAService         : Error while calling Gemini API
+
+org.springframework.web.reactive.function.client.WebClientResponseException$NotFound: 404 Not Found from POST https://generativelanguage.googleapis.com/v1beta/modelsAIzaSyDXgRilucPWTdkPryuN-3B29QKELzsbun0
+	at org.springframework.web.reactive.function.client.WebClientResponseException.create(WebClientResponseException.java:324) ~[spring-webflux-6.2.18.jar:6.2.18]
+	Suppressed: The stacktrace has been enhanced by Reactor, refer to additional information below: 
+Error has been observed at the following site(s):
+	*__checkpoint ⇢ 404 NOT_FOUND from POST https://generativelanguage.googleapis.com/v1beta/modelsAIzaSyDXgRilucPWTdkPryuN-3B29QKELzsbun0 [DefaultWebClient]
+Original Stack Trace:
+		at org.springframework.web.reactive.function.client.WebClientResponseException.create(WebClientResponseException.java:324) ~[spring-webflux-6.2.18.jar:6.2.18]
+		at org.springframework.web.reactive.function.client.DefaultClientResponse.lambda$createException$1(DefaultClientResponse.java:214) ~[spring-webflux-6.2.18.jar:6.2.18]
+		at reactor.core.publisher.FluxMap$MapSubscriber.onNext(FluxMap.java:106) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.FluxOnErrorReturn$ReturnSubscriber.onNext(FluxOnErrorReturn.java:162) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.Operators$BaseFluxToMonoOperator.completePossiblyEmpty(Operators.java:2096) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.FluxDefaultIfEmpty$DefaultIfEmptySubscriber.onComplete(FluxDefaultIfEmpty.java:134) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.FluxMapFuseable$MapFuseableSubscriber.onComplete(FluxMapFuseable.java:152) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.FluxContextWrite$ContextWriteSubscriber.onComplete(FluxContextWrite.java:126) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.FluxMapFuseable$MapFuseableConditionalSubscriber.onComplete(FluxMapFuseable.java:350) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.FluxFilterFuseable$FilterFuseableConditionalSubscriber.onComplete(FluxFilterFuseable.java:391) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.Operators$BaseFluxToMonoOperator.completePossiblyEmpty(Operators.java:2097) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.MonoCollect$CollectSubscriber.onComplete(MonoCollect.java:145) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.FluxMap$MapSubscriber.onComplete(FluxMap.java:144) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.FluxPeek$PeekSubscriber.onComplete(FluxPeek.java:260) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.FluxMap$MapSubscriber.onComplete(FluxMap.java:144) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.netty.channel.FluxReceive.onInboundComplete(FluxReceive.java:413) ~[reactor-netty-core-1.2.17.jar:1.2.17]
+		at reactor.netty.channel.ChannelOperations.onInboundComplete(ChannelOperations.java:464) ~[reactor-netty-core-1.2.17.jar:1.2.17]
+		at reactor.netty.channel.ChannelOperations.terminate(ChannelOperations.java:518) ~[reactor-netty-core-1.2.17.jar:1.2.17]
+		at reactor.netty.http.client.HttpClientOperations.onInboundNext(HttpClientOperations.java:933) ~[reactor-netty-http-1.2.17.jar:1.2.17]
+		at reactor.netty.channel.ChannelOperationsHandler.channelRead(ChannelOperationsHandler.java:115) ~[reactor-netty-core-1.2.17.jar:1.2.17]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.handler.codec.http.HttpContentDecoder.decode(HttpContentDecoder.java:166) ~[netty-codec-http-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.handler.codec.http.HttpContentDecoder.decode(HttpContentDecoder.java:48) ~[netty-codec-http-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:91) ~[netty-codec-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.CombinedChannelDuplexHandler$DelegatingChannelHandlerContext.fireChannelRead(CombinedChannelDuplexHandler.java:436) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.fireChannelRead(ByteToMessageDecoder.java:361) ~[netty-codec-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:325) ~[netty-codec-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.CombinedChannelDuplexHandler.channelRead(CombinedChannelDuplexHandler.java:251) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:442) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1519) ~[netty-handler-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1377) ~[netty-handler-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1428) ~[netty-handler-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:545) ~[netty-codec-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:484) ~[netty-codec-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:296) ~[netty-codec-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:171) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:796) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:732) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:658) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) ~[netty-transport-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:998) ~[netty-common-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.1.132.Final.jar:4.1.132.Final]
+		at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.1.132.Final.jar:4.1.132.Final]
+		at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+	Suppressed: java.lang.Exception: #block terminated with an error
+		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) ~[reactor-core-3.7.18.jar:3.7.18]
+		at reactor.core.publisher.Mono.block(Mono.java:1779) ~[reactor-core-3.7.18.jar:3.7.18]
+		at com.niranjana.ai.gemini.service.QnAService.getAnswer(QnAService.java:49) ~[classes/:na]
+		at com.niranjana.ai.gemini.controller.GeminiAIController.askQuestion(GeminiAIController.java:34) ~[classes/:na]
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+		at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.18.jar:6.2.18]
+		at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.18.jar:6.2.18]
+		at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.18.jar:6.2.18]
+		at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.18.jar:6.2.18]
+		at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.18.jar:6.2.18]
+		at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.18.jar:6.2.18]
+		at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.18.jar:6.2.18]
+		at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.18.jar:6.2.18]
+		at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.18.jar:6.2.18]
+		at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.18.jar:6.2.18]
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.54.jar:6.0]
+		at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.18.jar:6.2.18]
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.54.jar:6.0]
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.54.jar:10.1.54]
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.18.jar:6.2.18]
+		at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.18.jar:6.2.18]
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.18.jar:6.2.18]
+		at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.18.jar:6.2.18]
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110) ~[spring-web-6.2.18.jar:6.2.18]
+		at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.18.jar:6.2.18]
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.18.jar:6.2.18]
+		at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.18.jar:6.2.18]
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1797) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.54.jar:10.1.54]
+		at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-09T16:16:45.053+05:30 ERROR 20688 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.a.g.e.GlobalExceptionHandler         : Gemini API error: Failed to get response from AI service
+2026-05-09T16:28:40.806+05:30  INFO 34436 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Starting GeminiChatbotServiceApplication using Java 21.0.10 with PID 34436 (C:\EmbarkX\gemini-chat-response\gemini-chatbot-service\target\classes started by niran in C:\EmbarkX\gemini-chat-response\gemini-chatbot-service)
+2026-05-09T16:28:40.809+05:30 DEBUG 34436 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T16:28:40.810+05:30  INFO 34436 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T16:28:42.724+05:30  INFO 34436 --- [gemini-chatbot-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8117 (http)
+2026-05-09T16:28:42.735+05:30  INFO 34436 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T16:28:42.736+05:30  INFO 34436 --- [gemini-chatbot-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T16:28:42.801+05:30  INFO 34436 --- [gemini-chatbot-service] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T16:28:42.801+05:30  INFO 34436 --- [gemini-chatbot-service] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1933 ms
+2026-05-09T16:28:44.241+05:30  INFO 34436 --- [gemini-chatbot-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-05-09T16:28:44.330+05:30  INFO 34436 --- [gemini-chatbot-service] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8117 (http) with context path '/'
+2026-05-09T16:28:44.343+05:30  INFO 34436 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : Started GeminiChatbotServiceApplication in 4.244 seconds (process running for 4.61)
+2026-05-09T16:28:44.431+05:30  WARN 34436 --- [gemini-chatbot-service] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-09T16:28:44.432+05:30  WARN 34436 --- [gemini-chatbot-service] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-09T16:28:44.433+05:30  INFO 34436 --- [gemini-chatbot-service] [main] c.n.a.g.GeminiChatbotServiceApplication  : GeminiChatbotServiceApplication is started..........
+2026-05-09T16:29:02.449+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-09T16:29:02.451+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-09T16:29:02.453+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-09T16:29:02.765+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] c.n.a.g.controller.GeminiAIController    : Received question: What is Java?
+2026-05-09T16:29:02.765+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] c.n.ai.gemini.service.QnAService         : Received question: What is Java?
+2026-05-09T16:29:07.478+05:30 DEBUG 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] c.n.ai.gemini.service.QnAService         : Full Gemini API Response: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "**Java** is a high-level, class-based, object-oriented programming language designed to be platform-independent.\n\nKey aspects include:\n\n*   **\"Write Once, Run Anywhere\" (WORA):** Compiled Java code can run on any device equipped with a Java Virtual Machine (JVM), regardless of the underlying operating system.\n*   **Object-Oriented:** It organizes software design around data (objects) rather than functions and logic.\n*   **Secure and Robust:** It features automatic memory management (garbage collection) and strong type-checking to reduce errors and security vulnerabilities.\n*   **Common Uses:** It is widely used for building enterprise-scale server applications, Android mobile apps, financial services, and big data systems.",
+            "thoughtSignature": "EvkJCvYJAQw51sfVusQSEtMAXrFLJamip5456eERElCX/Y60ykpPmvLiZe9kI+o6oEn+m8aPZw3Pi1PAc9nxNyz+soYZ16DRApsdRDETPjmgyFc/mxJVGflXMGUoh222ap9YfbHaGE7evNLepjLTja9Guy4hVfh/XTEFd9fFTFrWv0RjogNt0nvTotlahQkvl4x41Iqw8V5g8RmBK5KT7xSnuqIq7HxWJv6kUQ55O9Db65rtQcqh0b9wtVn/GZ1f2qYiOOztsU4dbVAZhQ8Ccf8fxUfzm+cql2DMjo+ZrLCll/xTzZ8hJutdxDNYCwNC0W+J/XkYfb4qKFfwNTnUJe6vA2Ax1rBibgcZj5YpI2ySksIuogG4Y2biZbUaudf3s0a6JLRdmufB6TQhTt5CpEc0wxk47r34IpgnDfwkauAQcDNsZI0Z0oZlRJ1/kMCuiAU/VVD9PCRbpT2uj2wKVsn3WCkdPz4PlIZKUI80HFX2z/PaYjdb7vudBSToT/XEYufqPQUg/5b0XBZ5MS785iBRajJdQ5NlBM4WffUueNsos8OWlAt3I6b0GessXTp32X4f0NvgtPlQ/BM3QmwZKwtkDNWnCxQ+BXMyEK+4rfOGlwGYacOfAaFtn5zQvisIr/UdllNNLManYCE2YetZ/tp1Qp+afqnN5/GEMablOi0C3Oo3aaz4x1h+dfApwL5vT1r5g49z05Dyp/eBJvSmF4cU3BVcGlaO/FF37GC8Q64Y/h3D9blp/EBtlr0OSUtyAiWVku6Bno8BgVuK1dvT2fExZc3BiQ78HermvlrRlEcIE1FvVNdcQd8YRzHtmuZaGU63Z9BYYRLd+r7NRoortyJ95anH9Msh6B2IyrkAPdF2Q0c7lhSmBeYaPqnFTaeP3tifyOUPUcRFCr3yf6j3IGnznPnV7q3vcfryvKam+bvSB2VKx/PwUonHXlK7Ba045LH/Ck6FCDRoBDoCpuwf46kKsBw73bHH+aT5V4DkrN4PirJRiDvOuzFZ+8f6zTnUlfmutpNJIuRkNmnl/OB0uNEhBSS14t0pkNYTEfboPFO6IY5eMsd+QRQBkay/AhFENelFnoC/rmhA2GFLaZqHHZOx0hAjpJ/yyQOjBVb2uhvGVSeYUi8qgxo0AXUf4ObG1m+/hMZDKBGUDLMJdyzqmpzGl+iwhBdRYSao0JpMFEb8gfvgtxk5t/p7tyd3UIKSbKor8PoDkydVA9rYg1YxBt6L+z474c+t0mjnqY9b3AuucbOnv/ErZ6Cb/RhergkEW9RAiuDgISw1km+3YsGa4cTWIVCbO8iHQVrvnLLmKOapzdPTXuwxJfVeZ9quHNuHTg4dZLj6ikmOotI+j9o/dksZkvFYws4fIueM0RTTEaFnr9IzoG7V/S6qA6zquuBE1mjPILdUIOFEuSf0fsdWFjh8zFO4i9twdamsZjkWohSbUu1CQQpl5lSwY8f93m9QEtOuXNLiHdffBIXvk/4sksh7prUfQ4FOY/ggq+y8sIh+CAo+/V+eSpq80w7FkaBNpkD65UhMPX5mBXL3v1qKoZBoUYhXGAw4i8ufz2RhaGVC4pYiUAetPDYbYqpGVA3QwXRRVSU8ILwDgpo+xLicR1j23pa8phrQlR74z0CUAmhIjgzQF0uI3hDp7S2liY7Yc8/B79IZa4ajQNAigYxl2ilzBSjl3PH+jpY+VA=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 154,
+    "totalTokenCount": 454,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "thoughtsTokenCount": 287,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "eBP_affxHfTtg8UP_au-0QE"
+}
+
+2026-05-09T16:29:07.489+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] c.n.ai.gemini.service.QnAService         : Generated parsedResponse: **Java** is a high-level, class-based, object-oriented programming language designed to be platform-independent.
+
+Key aspects include:
+
+*   **"Write Once, Run Anywhere" (WORA):** Compiled Java code can run on any device equipped with a Java Virtual Machine (JVM), regardless of the underlying operating system.
+*   **Object-Oriented:** It organizes software design around data (objects) rather than functions and logic.
+*   **Secure and Robust:** It features automatic memory management (garbage collection) and strong type-checking to reduce errors and security vulnerabilities.
+*   **Common Uses:** It is widely used for building enterprise-scale server applications, Android mobile apps, financial services, and big data systems.
+2026-05-09T16:29:07.489+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] c.n.a.g.controller.GeminiAIController    : Response sent successfully
+2026-05-09T16:31:53.778+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.a.g.controller.GeminiAIController    : Received question: What is Spring?
+2026-05-09T16:31:53.778+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.ai.gemini.service.QnAService         : Received question: What is Spring?
+2026-05-09T16:31:57.668+05:30 DEBUG 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.ai.gemini.service.QnAService         : Full Gemini API Response: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "**Spring** is an open-source, lightweight framework used to develop enterprise-level Java applications. Its primary goal is to simplify Java development by providing a comprehensive infrastructure that handles \"plumbing\" code, allowing developers to focus on business logic.\n\n### Key Features:\n*   **Inversion of Control (IoC):** Instead of an object creating its own dependencies, the framework manages and injects them. This makes code more modular and easier to test.\n*   **Dependency Injection (DI):** The specific mechanism used to implement IoC.\n*   **Aspect-Oriented Programming (AOP):** Allows you to separate \"cross-cutting concerns\" (like logging, security, or transaction management) from your main business logic.\n*   **Spring Boot:** A popular extension of the framework that simplifies configuration, allowing you to create stand-alone, production-ready applications quickly.\n\n### Why it is used:\nSpring provides a vast ecosystem that handles everything from web development (Spring MVC) and security (Spring Security) to database management (Spring Data) and microservices (Spring Cloud).",
+            "thoughtSignature": "EokLCoYLAQw51sdhDi/+bIwlNIIrh0Qw+uwhYnb6s8WjrhwPnYXUfYCiEmAV4tbu3wpcLkcUzk9wVv8K8wZ3anM99YMleA1uTencFxZBTqveIko2Pm3BkhnbZa3Bu/Qx2QGh7uyEiJYLkW9hhdFngkE1AoRhL5AYZAEXgREyhQ++f9CPAUeR1Ydt5oVGtlBhPeOJKlesPV0FX+AerwDdOefQpmSvmbuhRsp/Y75SR7foKxYSOOYGPnVxFhilXHtyspwrCMxWPRnfAbfTveuKpsDA4b9fRce+9buj8uEkApwp1+vtJ93h4a9izV9y7nEVHDnKKTTBThOfAcS0+Zi/l0FWJI8b71oaJVDfv8Afpog1Nwt43VQwsKF/o4CCmuYqhavuqqgFY5q/IAY7E0a/gFFiVHinTjaKN7pQQ1lzloifW+cxVQHhlPK2BbBPxbVsUGogcYAqlJddQ016JhZiGbfQJBWXM5b6Rfr92WAGPNRZ8SDeaRKyZ2jf6rPmmqY/Bwr8NC7ZZ7iCS2v6b5lgQs3AcAMCZNbKamcCotz2/XHlpTNK5j8NR+RanQQPvFHFWlSxEhcobzpUmSf6B8jaaj0+9iZhyLX0PuG6l5BGn4VBzeNLEjwboM+gpLc1wdksrJuskOKc3cUkpuOVt1sPxyl6DEebWcMuRT5LX3WiJWBO9u+8U2ztajEZeenqAEllUA2LKB+49lkq5EZDt3uwPoC2px4oR7KwfkXCXoz0lQsskqpaoe53w6NQdwjtKGCEs/DlPDKvY1Vz7yUDqR8+K96RkGOSVb6edQk8hiCv6kQY8s3dxSJlrWvHl0d2mfMOk0S86zIAEJhawpI/SeI+HAZD/+dzRC5Cm6NPjKWyBtyjj5MofhFYmSXh2mYThiuNYYkXYE92asK7VFJW9oafy9l8PU4rMkkUxIaE43qfEytBi3OqoKLRj0/kALGGODltwWeXDdSnPEc8XphuOWz0RN3HbsgBER2Eo9iilCGmRZM/B2Vqt9J1r6zWg7LyXM6IqXhpZsInG+wg8kS5eQtoSTFaO5id8BqgI8cM+bLO9fufcHGXgrBe3T4Br5izXrs+eP7HIE9eFxbSpqH+wvG7iGTaMuznWHuQmV3UXF4e8amuCa7KfYxO0//xKIa90dgXAEEKqbR1vcRyDDAz50uD15PYLByghoanHdf7fWh8yQpfnyAIADrQYRIIz8iWrORn8WRkg25cD40op/pXPov4vTqF7+nSSnQ3LA2FlNk1L7iSEqBfWYlvAaBNy+AI2X9LodbHExkjwxRkpqJRnY6jA3L8hVApJeKE1m0tiRO/EQBCKKTHUTne8FvtuGxW4tyGnzHp1E3cpXTTrrGOt8Jf3+alNpYKwUteEKjWICjSkMBGP/ZfPZZmeqdEIaZ8lYUZn9H5yyRYvHu1Qv+iRgbdadA6XjsjaPr1lENPEj/XeqNDZYVK1Yj0gN2oWAe0AnSPCWP+Bq73fuajyfPxwU/LfJhl4RNogiBkv56pX9vUhQIX/DMO4QvZyAhBSSzF+rrK2tg0uM+2/aIdUFHXgxa7VZ8Hd4fmXVJldW4pTjI6mzpREG6claxri0WDc5BCnzn1cq22WPyFbQVDwT2ijgr09/MN+pXrEYxh2Go1UYh4PJdCUdsWTZXoakuHMv4C6iQ4Cds3BMWOaem9aA1oBLahG1mZ86llqLxCwTQeV0tSrwFdJS+OraMFyIDwHAaCYJKABRqg+QRG5mX0MHLFHpJvEBZXUuMXdV58der1i8VsVO5R8Gpbqo1SjjWis5pibTkAumHS0ZoWrvUuXZw6LJZSemDaogY7KWgxZqa9YXeQpQrb7cOsf4gtfbwPr0PMV1vmicj7lpBovTXn3KSAJpngLkXOInLj5znF/OdTQQ=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 227,
+    "totalTokenCount": 557,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "thoughtsTokenCount": 317,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "IhT_adLlB4XPpge3ocjQAg"
+}
+
+2026-05-09T16:31:57.673+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.ai.gemini.service.QnAService         : Generated parsedResponse: **Spring** is an open-source, lightweight framework used to develop enterprise-level Java applications. Its primary goal is to simplify Java development by providing a comprehensive infrastructure that handles "plumbing" code, allowing developers to focus on business logic.
+
+### Key Features:
+*   **Inversion of Control (IoC):** Instead of an object creating its own dependencies, the framework manages and injects them. This makes code more modular and easier to test.
+*   **Dependency Injection (DI):** The specific mechanism used to implement IoC.
+*   **Aspect-Oriented Programming (AOP):** Allows you to separate "cross-cutting concerns" (like logging, security, or transaction management) from your main business logic.
+*   **Spring Boot:** A popular extension of the framework that simplifies configuration, allowing you to create stand-alone, production-ready applications quickly.
+
+### Why it is used:
+Spring provides a vast ecosystem that handles everything from web development (Spring MVC) and security (Spring Security) to database management (Spring Data) and microservices (Spring Cloud).
+2026-05-09T16:31:57.673+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.a.g.controller.GeminiAIController    : Response sent successfully
+2026-05-09T16:32:16.976+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-5] c.n.a.g.controller.GeminiAIController    : Received question: What is Spring?
+2026-05-09T16:32:16.976+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-5] c.n.ai.gemini.service.QnAService         : Received question: What is Spring?
+2026-05-09T16:32:21.115+05:30 DEBUG 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-5] c.n.ai.gemini.service.QnAService         : Full Gemini API Response: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "**Spring** is an open-source, lightweight Java framework used to build enterprise-level applications. Its primary goal is to simplify the complexity of Java development by providing a comprehensive infrastructure and programming model.\n\nKey features include:\n\n*   **Inversion of Control (IoC) and Dependency Injection (DI):** Spring manages the creation and lifecycle of objects, making code more modular, decoupled, and easier to test.\n*   **Aspect-Oriented Programming (AOP):** It allows developers to separate \"cross-cutting concerns\" (like logging, security, or transaction management) from the actual business logic.\n*   **Spring Boot:** A popular extension of the framework that allows for rapid application development with minimal configuration.\n*   **Broad Ecosystem:** It provides specialized modules for almost every need, including data access (Spring Data), security (Spring Security), and web development (Spring MVC).",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 184,
+    "totalTokenCount": 655,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "thoughtsTokenCount": 458,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "ORT_aeGTDePKjuMP5-DfgAI"
+}
+
+2026-05-09T16:32:21.115+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-5] c.n.ai.gemini.service.QnAService         : Generated parsedResponse: **Spring** is an open-source, lightweight Java framework used to build enterprise-level applications. Its primary goal is to simplify the complexity of Java development by providing a comprehensive infrastructure and programming model.
+
+Key features include:
+
+*   **Inversion of Control (IoC) and Dependency Injection (DI):** Spring manages the creation and lifecycle of objects, making code more modular, decoupled, and easier to test.
+*   **Aspect-Oriented Programming (AOP):** It allows developers to separate "cross-cutting concerns" (like logging, security, or transaction management) from the actual business logic.
+*   **Spring Boot:** A popular extension of the framework that allows for rapid application development with minimal configuration.
+*   **Broad Ecosystem:** It provides specialized modules for almost every need, including data access (Spring Data), security (Spring Security), and web development (Spring MVC).
+2026-05-09T16:32:21.121+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-5] c.n.a.g.controller.GeminiAIController    : Response sent successfully
+2026-05-09T16:36:22.461+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-8] c.n.a.g.controller.GeminiAIController    : Received question: What is Spring?
+2026-05-09T16:36:22.463+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-8] c.n.ai.gemini.service.QnAService         : Received question: What is Spring?
+2026-05-09T16:36:26.764+05:30 DEBUG 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-8] c.n.ai.gemini.service.QnAService         : Full Gemini API Response: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "**Spring** is an open-source, lightweight framework used to build enterprise-level Java applications. \n\nIts primary goal is to simplify Java development by providing a comprehensive infrastructure that handles \"plumbing\" tasks, allowing developers to focus on business logic.\n\n### Key Characteristics:\n*   **Inversion of Control (IoC):** Instead of the developer manually creating objects, the framework manages the lifecycle and configuration of application objects.\n*   **Dependency Injection (DI):** A pattern where the framework \"injects\" required dependencies into a class, making the code loosely coupled, modular, and easier to test.\n*   **Aspect-Oriented Programming (AOP):** Allows developers to separate cross-cutting concerns (like logging, security, or transactions) from the main business logic.\n*   **Spring Boot:** A popular extension of the framework that simplifies the setup and deployment of applications through \"convention over configuration\" and embedded servers.\n\nIn short, Spring is the \"framework of frameworks\" that provides a unified way to build web apps, microservices, and complex backend systems in Java.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 226,
+    "totalTokenCount": 637,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "thoughtsTokenCount": 398,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "LhX_aZbdMbm1juMP3uWXsAg"
+}
+
+2026-05-09T16:36:26.764+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-8] c.n.ai.gemini.service.QnAService         : Generated parsedResponse: **Spring** is an open-source, lightweight framework used to build enterprise-level Java applications. 
+
+Its primary goal is to simplify Java development by providing a comprehensive infrastructure that handles "plumbing" tasks, allowing developers to focus on business logic.
+
+### Key Characteristics:
+*   **Inversion of Control (IoC):** Instead of the developer manually creating objects, the framework manages the lifecycle and configuration of application objects.
+*   **Dependency Injection (DI):** A pattern where the framework "injects" required dependencies into a class, making the code loosely coupled, modular, and easier to test.
+*   **Aspect-Oriented Programming (AOP):** Allows developers to separate cross-cutting concerns (like logging, security, or transactions) from the main business logic.
+*   **Spring Boot:** A popular extension of the framework that simplifies the setup and deployment of applications through "convention over configuration" and embedded servers.
+
+In short, Spring is the "framework of frameworks" that provides a unified way to build web apps, microservices, and complex backend systems in Java.
+2026-05-09T16:36:26.764+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-8] c.n.a.g.controller.GeminiAIController    : Response sent successfully
+2026-05-09T16:37:05.474+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-9] c.n.a.g.controller.GeminiAIController    : Received question: What is Spring?
+2026-05-09T16:37:05.476+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-9] c.n.ai.gemini.service.QnAService         : Received question: What is Spring?
+2026-05-09T16:37:09.063+05:30 DEBUG 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-9] c.n.ai.gemini.service.QnAService         : Full Gemini API Response: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "**Spring** is an open-source, lightweight framework designed to simplify the development of Java enterprise applications.\n\nKey aspects include:\n\n*   **Core Features:** It primarily uses **Inversion of Control (IoC)** and **Dependency Injection (DI)** to manage object lifecycles and promote loose coupling between components.\n*   **Purpose:** It handles \"boilerplate\" infrastructure (like database connections, transaction management, and security) so developers can focus on writing business logic.\n*   **Ecosystem:** It is a modular ecosystem that includes specialized projects like **Spring Boot** (for rapid application setup), **Spring MVC** (for web apps), and **Spring Security**.\n\nIn short: It is the standard framework for building modern, scalable, and maintainable Java applications.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 159,
+    "totalTokenCount": 569,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "thoughtsTokenCount": 397,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "WRX_acPpKtCgjuMPpZq_SQ"
+}
+
+2026-05-09T16:37:09.063+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-9] c.n.ai.gemini.service.QnAService         : Generated parsedResponse: **Spring** is an open-source, lightweight framework designed to simplify the development of Java enterprise applications.
+
+Key aspects include:
+
+*   **Core Features:** It primarily uses **Inversion of Control (IoC)** and **Dependency Injection (DI)** to manage object lifecycles and promote loose coupling between components.
+*   **Purpose:** It handles "boilerplate" infrastructure (like database connections, transaction management, and security) so developers can focus on writing business logic.
+*   **Ecosystem:** It is a modular ecosystem that includes specialized projects like **Spring Boot** (for rapid application setup), **Spring MVC** (for web apps), and **Spring Security**.
+
+In short: It is the standard framework for building modern, scalable, and maintainable Java applications.
+2026-05-09T16:37:09.063+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-9] c.n.a.g.controller.GeminiAIController    : Response sent successfully
+2026-05-09T16:37:34.106+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-10] c.n.a.g.controller.GeminiAIController    : Received question: What is Spring?
+2026-05-09T16:37:34.106+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-10] c.n.ai.gemini.service.QnAService         : Received question: What is Spring?
+2026-05-09T16:37:37.725+05:30 DEBUG 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-10] c.n.ai.gemini.service.QnAService         : Full Gemini API Response: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "**Spring** is an open-source, comprehensive framework used for building enterprise-level Java applications. \n\nIts primary goal is to simplify Java development by providing a modular infrastructure that handles \"plumbing\" code, allowing developers to focus on business logic.\n\n### Key Features:\n*   **Inversion of Control (IoC) and Dependency Injection (DI):** These core features manage object creation and life cycles, making applications more modular, flexible, and easy to test.\n*   **Aspect-Oriented Programming (AOP):** Allows the separation of cross-cutting concerns (like logging, security, or transactions) from the main business logic.\n*   **Spring Boot:** A popular extension of the framework that simplifies configuration and enables rapid development of production-ready microservices.\n*   **Ecosystem:** It includes specialized modules for various needs, such as **Spring Security** (authentication/authorization), **Spring Data** (database access), and **Spring MVC** (web development).\n\nIn short, Spring is the industry standard for Java development because it makes building complex, scalable, and secure applications faster and more efficient.",
+            "thoughtSignature": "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"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 232,
+    "totalTokenCount": 656,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "thoughtsTokenCount": 411,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "dhX_aY6jFM63juMP7K2OmQM"
+}
+
+2026-05-09T16:37:37.725+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-10] c.n.ai.gemini.service.QnAService         : Generated parsedResponse: **Spring** is an open-source, comprehensive framework used for building enterprise-level Java applications. 
+
+Its primary goal is to simplify Java development by providing a modular infrastructure that handles "plumbing" code, allowing developers to focus on business logic.
+
+### Key Features:
+*   **Inversion of Control (IoC) and Dependency Injection (DI):** These core features manage object creation and life cycles, making applications more modular, flexible, and easy to test.
+*   **Aspect-Oriented Programming (AOP):** Allows the separation of cross-cutting concerns (like logging, security, or transactions) from the main business logic.
+*   **Spring Boot:** A popular extension of the framework that simplifies configuration and enables rapid development of production-ready microservices.
+*   **Ecosystem:** It includes specialized modules for various needs, such as **Spring Security** (authentication/authorization), **Spring Data** (database access), and **Spring MVC** (web development).
+
+In short, Spring is the industry standard for Java development because it makes building complex, scalable, and secure applications faster and more efficient.
+2026-05-09T16:37:37.725+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-10] c.n.a.g.controller.GeminiAIController    : Response sent successfully
+2026-05-09T16:38:40.974+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] c.n.a.g.controller.GeminiAIController    : Received question: What is Spring?
+2026-05-09T16:38:40.974+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] c.n.ai.gemini.service.QnAService         : Received question: What is Spring?
+2026-05-09T16:38:44.899+05:30 DEBUG 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] c.n.ai.gemini.service.QnAService         : Full Gemini API Response: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "**Spring** is an open-source, lightweight application framework used to simplify the development of complex, enterprise-level Java applications.\n\nIts core features include:\n\n*   **Inversion of Control (IoC) and Dependency Injection (DI):** It manages the creation and lifecycle of objects, allowing developers to write more modular, decoupled, and easily testable code.\n*   **Aspect-Oriented Programming (AOP):** It allows for the separation of cross-cutting concerns (like logging, security, and transaction management) from the main business logic.\n*   **Comprehensive Infrastructure:** It handles repetitive \"boilerplate\" code (such as database connections or error handling), allowing developers to focus on the application's actual functionality.\n*   **Ecosystem:** Spring is a vast ecosystem that includes specialized projects like **Spring Boot** (for rapid application setup), **Spring Security**, and **Spring Data**.",
+            "thoughtSignature": "EtoQCtcQAQw51sd+Mo0VBCpB2fASnhdNb40nHAsMhLcqFX04XfJS87gAv+h4grUiv1+CK85do01psDGPjkuQ5h7OJ/KEiHwqKadOVjcmhpwK4L42pP0kkP9U0949seyaCLyiJn4cSyDd1Smf7upFZS/gCtqTyw5MvyAIkao1dZmZ4X3IxF+9b6bw9YVDeCXb3iEzVYrpIo+9sYgfBC39BQu9lkOTW25Llw5CPgLhomayGs/3mJStyFqK2zq/Y1r0FlXtLIPC1pcZIcTwmYPaP0c4a2w0HhJDb0SiwN9uvTOTeA/O+7WV4Mh3yksaRkNBiUGPbjmf+YCUXuNQd5p42DljkobTIIlidCYqRpRU2HzKcT3vy3ywmPKgFSUhOaIO1bv+DLuuV/Uq6o5Px5QJmnAWfQzpMVNsInSyeC51MtgZ7i9I78HBr3Kqo4T4OiC1I1tHd4wClARYiVcHrnFlLpLHijv+jlPiEUvsXfnPHM33VI8iJVprdylr01N6PbbxXxMylIeiHbN4w4cCIDh/uycSlPGzACXhxBKn980A3ZJ3kbT0vOP5XlgSPVQXM7zMqX+WnSMQE2fAwgF+fFGB3hXAN43N/YrN8z+zo33yLRXvxRRWmqxabNYdVq3S2Uj/sdqbJgqCJ8F0Ub6JE2nsSSibLJlAiV8Nb+mwOfohVjBlTi5RjWXdztyTLfYWRrpgfPmWmKcksseLroCrWnsrfaGR5xfuYoDwdtuRr5DcBsRB1RYSiummNupqNzX4zWdMdfZ7HGMOE/Kp6crlD65i2W1KIHjvWMlgd9gbj6IcYWenyDPgLQ4A9LMJVwugbb1RonyWAZgeDQJ0/uCZr6leuehbII4sOkCe7Pq5e3DscY/pdnjYXLpUdihfrXZkV12BrHsqQqvkHEhXWmWngeNhQmWNJ7KFz+uC8job4yxVUJWvwyVwAM5A7D6SkUV4MMsezFmf4UZfxg/VS1kv1iXVcx4oCbzE0y5iXF35F1nfAgIiUUevVM9fjiSmXgBIcUz36A8nC05acwH0A+8hmVfPRektHLoY/pzM5sUvbzMYEx6ppAh90nvjbJxuK6ebyGDAwek+1mKZ77L1WGoP2HcAT5UXHljBlbAnE7TuIA0s3QSdbjHk4VcxBqSrvagCMWeZB6ZXaL0Bh34JZmjZFl3nSS7cbr1QfZZuMHFDTHP1+NlMAMrc9G3GLSYjEGO+RkL2MQ+mSHeOhcpmdKu9QevZMO3MKmoSY9O0gApyBpX19TUWyPNDWV1ZbfdyeaRPnZqVd1g8XOPIAsrXAtHxzDapQa6yZFBapYj+jnHq/PxAKq60PbTnDFMEbYyO2YgvjV/tcXo88odWr8orNIDp+8/ymyAhXE+ng9KquTNFzyQZGjEksy45w4lNiHRz5M9HBCdN2zcXuDSMgpvE2YUfxNe8i0EKkiFmb+Gas5rp7OOzMaQdBaSAvpQa9I+FJmybpGknFMstj3vatemQdp07TjKu2ymJjCLRUaDpGTigC8fAW1Rbe7S3WzfbuAzAulkTOe0wJ+tOe6fmSQf4qBOEZub8geGpyaoZesdvWZfGarf9MBaefLypVou7kNDsR3IUL2PFANX8xgotfXR746W42EbqMsnS8lLJJ1dAaCU5xiYpldlmJA6oSr88t02ljRDbJzF3dczEQkr/J+fCmok5sk2biIzLxjTVRLQVdlm3uezZdJ4xxPhbnaiV0rdFCk3fwnZtmoKJ+O3A9f5gQziofo4s71bukqsxwFcAR2hJMIYNDID0i1qKYWRDvqU03+5yy6VUZWUd4c8DzCVsewr6cOKPTeYSIDo2iCfsQQauqkoTisl5fZnZl+4jpe01ojMfmFh82ZxP27NfLSJBxHgi5NoeUdnobDVJ9E+I3aN8r3E0paMPlbU2zFrqf+0KmaqWvZKCqP2hltYGN7GDZ0i6YV4BEC+3ByfN9AvC0F0HOIrAxHHtxU7gu0zCUytGk5qehyg4XmIf+EZhHybRYXEXpBYl0ihekhMcVwfurupzQXceNZZcj69AHIOJoPCNuikyouCOrZEu8y0m0sIrt3aTuWSPdGifHhWokyhMwR9oeJ/NjrACQjmrl7Q/5zm3Uight16yMmusUtorpQc2BYIwUqcgvDOvJB/U9dtAamsmfdjFaOn88hAz22ht5sZ2/Cv8lGBHTzM7mXrdeo61ijrsUm9xAAQFPg21rZYyHnPHJm4yC856uRXxUC1SfpCQy7Yj3E9QKQCOShAobHjnEX0FfL/tCAk5DHUaFrGTRhO+kMg1Iqb9owBUrPLpSb3fPPQGQ8AbOAQ1ib6XkyMTf/D7mot28XVISbrGyiahheJ9LXjP5c1jtIRDK74v8i/GpkRJL3EMi/yipHEiUR/qEL16FyXogC0b867BXuCxevvA4Z0AFSTNSgK3AXt3JvUKUxdpDKc04TUFT+CtKFT029NjFg6SvVM6XFM8inpeQu6NP/UG31WQVXV1X/Cb5LW03IV4lE19dhxTBSBBOThvTGEKscUnZO0p7nu8Gkr5DeLJnubzDrBraMaX6ryoEonKEuvLp/m0E8PGdYQos5COVPyx7AkB5b2L9h2km0OEHrczx5sGVZDaQzi9ruF5DZ3HgiF0gji6wLKh066NHOKTJnTlqN0n5RAqpWTtyrb8LcPy+u4wCllxdR2oMwkdtiRfFwmuEpusjBCzcz/GtBn5YzbfV9a6ukE8GJSueim21BrOwZ3qilXlibs5v7YzquRaozoUoSYIVQjFtTH79BMkqf9eKuFaJ+0XEN+n9L8cQVbF4IPKcJGz1NWIF59FYs4eGTqhZjRvX6SmtYAvgSnhsF7lgClnSffvXRrF152/JZv81nw="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 186,
+    "totalTokenCount": 671,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "thoughtsTokenCount": 472,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "uRX_aaLeD6PrjuMPzLq9qQc"
+}
+
+2026-05-09T16:38:44.902+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] c.n.ai.gemini.service.QnAService         : Generated parsedResponse: **Spring** is an open-source, lightweight application framework used to simplify the development of complex, enterprise-level Java applications.
+
+Its core features include:
+
+*   **Inversion of Control (IoC) and Dependency Injection (DI):** It manages the creation and lifecycle of objects, allowing developers to write more modular, decoupled, and easily testable code.
+*   **Aspect-Oriented Programming (AOP):** It allows for the separation of cross-cutting concerns (like logging, security, and transaction management) from the main business logic.
+*   **Comprehensive Infrastructure:** It handles repetitive "boilerplate" code (such as database connections or error handling), allowing developers to focus on the application's actual functionality.
+*   **Ecosystem:** Spring is a vast ecosystem that includes specialized projects like **Spring Boot** (for rapid application setup), **Spring Security**, and **Spring Data**.
+2026-05-09T16:38:44.902+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-3] c.n.a.g.controller.GeminiAIController    : Response sent successfully
+2026-05-09T16:39:09.162+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-2] c.n.a.g.controller.GeminiAIController    : Received question: what i ajav
+2026-05-09T16:39:09.162+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-2] c.n.ai.gemini.service.QnAService         : Received question: what i ajav
+2026-05-09T16:39:13.264+05:30 DEBUG 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-2] c.n.ai.gemini.service.QnAService         : Full Gemini API Response: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Assuming you meant **Java**, here is a concise explanation:\n\n**Java** is a high-level, class-based, **programming language** and computing platform first released by Sun Microsystems in 1995.\n\n### Key Characteristics:\n*   **Platform Independent:** It follows the \"Write Once, Run Anywhere\" (WORA) philosophy. Code written on one system can run on any other system that has a Java Virtual Machine (JVM).\n*   **Object-Oriented:** It is designed around \"objects\" (data) rather than \"actions\" (logic), making it easier to manage complex software.\n*   **Secure and Robust:** It is built with strong memory management and security features, making it a top choice for enterprise-level applications.\n\n### Common Uses:\n*   **Mobile Apps:** It is the primary language used for Android development.\n*   **Web Servers:** It powers the back-end of many large-scale websites (like LinkedIn and Amazon).\n*   **Enterprise Software:** Used by banks and large corporations for secure data processing.\n\n***\n\n*Note: If you meant **Ajax** (a web development technique) or **a JAR** (a Java file format), please let me know!*",
+            "thoughtSignature": "Eu8KCuwKAQw51scLe/D9upLWCAWBf3ghgH2KLjNR8dG7GeaOi47sywo3YJQa9M/tsHwrcl5X7F5Egnf/7LzSzWQleNkA0Wh+pYRPN7oYTr0WM4tJCoy3O0dqlrThS4UB7jPXXZUwapCCyr+xoR1+bIjlN0eF8p2v6DJEezj0y5NAB/qtH4ps5QsEMPqBRcMU2/2DbpjMutLUNemH7byT9dUCUktN1JisS4tpYJpyKrWmXvo3CfN7a/hPfkYsl/Tk5RfttCDAS5ujpR0E/AXIYLUvjfNePEeOEvqaC9bux1vzjUEF/blq8uHq+jMjW66jgkvWY2XLkcyaoBAgZSvSDQUCS8EsRp0o1fyh29cPee+JM6puCdOJs9Sq7yGd/4GlDro9Kh0JnYeSiEmB5k0JmxkEQqcG6JVEWxgDu6NlTEja85cmbe9ivO2NPX8Hod55wWRKLvuP0dbYSAGZL4rLKI9cbIOF1RPwdyuuvZepsy7tYuGrTb+P9r2Nrp87lAk629YqfKJAlGrDURN8TB8FNvO2cXkfaMzxHjwKaBFVX/NJPVl9PtaB53UET/Rk1NT7WHgBvI/V26EijPqvk8LA/yJSaNV6493S1Pgp2Oj00bwOB/mmtiSvzH4jTSPJaRU5zJPn9+HajrNhYDRNQOKtlrQsl6lCeQAgwchtlrOrqrgX5dq5mW66Zk0ClzLgVBT+Gw6lI3to25/HxirYZPR0Rmt3fzgvleKvwUJPBWpbGWzkHbGFz820EOjKSgqAmNK6MEzzGJEp2INfo/d8mMaC70MFghqVWaxUJHA+55cM9sTR4K+F0JMJp9FMI9rtpCI5x+XYxgtv76WQm9ASetu1dnOApHlc8QbVIRRInuFyTGOumVM2SLuUKEAgDxAtYRTboR6HSJqyebYv9RJZLkWStI5RKfMN+rm5RVV9gIce00q9mpLR6Sg4GGOjm58k7lJCwcVNCSkmdTkr4KVv4RsOQl/cQ7gqYtGCvIE+NRXNrw9UNzMMWvJipznduLXQYEURmsCenjMDaud+k7FvsU0KpwlFgcgUoxkx4z0eVkl03YXbn2rRDM445q76x//ZEX744IxSH1TqlBKxwHMhR16Tocnx8PAUyZg5qyxJwiFXuMmI1dTv2zRBPzG5TGUEaR2H7UUb2D9YVOnZ4hET61YpAVQCOkv2kztI2IZRUtSx/fuSbMRcQHsFh7R4pkkjWsbN70Q5Q1k9+O6huHATpEupDyPrxLxJc2Pga5InxaAofWNX5NpXuo+1Tv6y4kQXaMv4T3T1JXkepqooPD9LNta7P8tcsKkf8W5lySwhbJPONH5CGdUXh9w/FwO/NeX2ckkzE2mMAy9Wg7CpJsfeCH2OpyWtQkd0X3se2V1Z3vQKt2jiJre8HP2Q5Y2M/GdVGKc+r1snL6n8TBVOt4T6uYmJ/vigqd7/ma5ViJVeLm1wdZ25TkS+7rfXi4r/z18Fs8koGigZwXdFL8nNaeEfh+v9Yvw4Y93Zj20O/lYJa0FKfxwj4HCTamwl4Fy4j8ZzUIPaBzZgJD0T9V8YT7SChPCmkomHpvb4rP0KeI5crP8+0B0PwjReiQ2Aif/VlSUsWws/aopzmJ3aLrZzTRHLRcyhoytL7bQ4MJwCe6KKM9nN48yoRnFBnCdTwMSyksmry71waULKbmyEcKat+8VkT5fkDZLA3PcqfH/jci4snjtFWgCWRX4Te7azp8mAvEoijwKFFsuR/pbUXYJq4l4raFfNCBANSgQsF0p4HjxQQa5UDxwnjIdWsYyALALn/o2oEKtJivHFqvsBQfGQdHE7uONo8yQ7nK7I8I5AXb4Lfmb50br3v9sK2tqc/OqWNkGfMK/Q1HU="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 259,
+    "totalTokenCount": 611,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "thoughtsTokenCount": 339,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "1RX_acKuGPfw4-EP8OPjoQo"
+}
+
+2026-05-09T16:39:13.264+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-2] c.n.ai.gemini.service.QnAService         : Generated parsedResponse: Assuming you meant **Java**, here is a concise explanation:
+
+**Java** is a high-level, class-based, **programming language** and computing platform first released by Sun Microsystems in 1995.
+
+### Key Characteristics:
+*   **Platform Independent:** It follows the "Write Once, Run Anywhere" (WORA) philosophy. Code written on one system can run on any other system that has a Java Virtual Machine (JVM).
+*   **Object-Oriented:** It is designed around "objects" (data) rather than "actions" (logic), making it easier to manage complex software.
+*   **Secure and Robust:** It is built with strong memory management and security features, making it a top choice for enterprise-level applications.
+
+### Common Uses:
+*   **Mobile Apps:** It is the primary language used for Android development.
+*   **Web Servers:** It powers the back-end of many large-scale websites (like LinkedIn and Amazon).
+*   **Enterprise Software:** Used by banks and large corporations for secure data processing.
+
+***
+
+*Note: If you meant **Ajax** (a web development technique) or **a JAR** (a Java file format), please let me know!*
+2026-05-09T16:39:13.264+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-2] c.n.a.g.controller.GeminiAIController    : Response sent successfully
+2026-05-09T16:41:13.052+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.a.g.controller.GeminiAIController    : Received question: What is Spring?
+2026-05-09T16:41:13.052+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.ai.gemini.service.QnAService         : Received question: What is Spring?
+2026-05-09T16:41:17.677+05:30 DEBUG 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.ai.gemini.service.QnAService         : Full Gemini API Response: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "**Spring** is an open-source, lightweight framework used to build enterprise-grade Java applications. \n\nIts primary goal is to simplify Java development by providing a modular infrastructure that handles \"plumbing\" code, allowing developers to focus on business logic.\n\n### Key Features:\n*   **Inversion of Control (IoC) and Dependency Injection (DI):** Instead of objects creating their own dependencies, the framework manages and \"injects\" them at runtime. This makes code more modular and easier to test.\n*   **Aspect-Oriented Programming (AOP):** Allows developers to separate cross-cutting concerns (like logging, security, or transaction management) from the main business logic.\n*   **Comprehensive Ecosystem:** Spring includes a vast suite of modules, such as:\n    *   **Spring Boot:** Simplifies configuration to create stand-alone, production-ready applications quickly.\n    *   **Spring MVC:** A framework for building web applications and RESTful APIs.\n    *   **Spring Security:** Provides robust authentication and authorization.\n    *   **Spring Data:** Simplifies access to databases (SQL and NoSQL).\n\nIn short, Spring is the industry standard for Java development because it promotes **decoupled code, faster development cycles, and high scalability.**",
+            "thoughtSignature": "EoALCv0KAQw51seteAvaXDK7k00E3YCbkZkezdssg2A248YFpWTgutIyK25wUFULfErFKoLglcLHETQ8Y4hw5kGPkrw9TP4UWztLU+KTRQC/XVmecYOYK2erIYPO5NiLyHuQNAXxXCF16EcfsL1wGfaT4kMqMcAAgpqVptG+e+rwYGzchUnJ5KMqdZ+USYx3A8TKFYhkpFF9yefcWqeyK+apfWBmYg8jOspw576g5PAB45hA/8oXTcYkDI8Cp9ph5SneNXjqC9Z34l8Xzt5rAoqKtmQemTI3PZJXRuC79/D4bOw33krFOwqtYaeQ5FfYfQxaqnaNcHnXEu9gAF/uNfX39HfCJB2r0wzMuf+clepR8tXC13KVHmpQ9CQH6VxfS8ZkZBB1RaNkVKsT87F0pNzv20R6PozWO0X+UaTBhWkAxEha4A3Grwr/PitZBsDrm4g+NIzH3RragRH7g+qx14MyODf1AF9WQPhHptPTux39pBAzr8Ij/2zQK/f7Vyq30tNHKOj302HYPOI8zAyaQGFV9TgJGagcSsDKwdpJ4hSZcLpDeopjl+ekp2PJhmndw24lEHsAAlK8EHRwQxNMbOTQlU+3r63JyBZHNwvjaWJbn0nlTcXXU4fMrsSaz7qnyOEtGKaLg/qvLOPxxqfMjXwaJsdB3klf+C1QbVX5K2fAyAPfmHBL14HDI6Hftpaxbh6eQSC5coqNstKa6+TSeJsoWLM7fk1SIjgZe2g7PMhgcWdwlfkzoeFo75wiSvT/EVWgxTRw14pnhFfOwsxRHE8ws+IDCwn4jpc8QnZcAbXKv8NhGBF6BlYL0yLwej1/84Oc64c5MqrK6jBFYlInLwDVXA1ysekpgGAZSeiOToy7PmvT8g2xQ9cKDEgQkqVrLqZ3gt6xI9HDI9sCfmicsPl7znLCR4Yh3Qck0ci6++rV8vzFwUOEFhU5M7FMULbZt5jkOMbJD6L1de8aDLjIqqiTQYeFt8+/ns/TWPhsdxcp16ahQMC9ZZcsdmTCqnTA4Ib2zyop/G9mNOpPBwo7WKLVu9P4iCkrLJwiCQZM9X4THXqkcyHdewiAKYzfwZKqPHEekET04ZmUCzU/VnNflYI24j10l1+xRzMvBnqBZ55hvO+rilSigOXeDBZuPMvEneTTfXS1c+Ls2OuAV8pwECGVDOU8pmEe1YVn70DKP/S8rXC4p19u4nczanmgKgnwRt4qsidLZQ0ncJPinvhVjk6nJqdhwRe+VFX83e0szcWyXd8UItKQ7waRFMSc/egFOH/jYplgeR1HwqfyjcvcwBU/FynXC8/AE8AtEYq060IkjRRr+nucHbC0HT5RukfRjO4PveB3ky6IqTGGnROW4lszNcpa16D6Ufc9jWLPj24j9sJzBZyUPM+JAigu12SSw2vmV8ogem5YzcK2cRhF5uMuAThxIgLy9ota7kkg7Y0tLmmxWpt/VlpQ4hJf3wP0oJQDFlEw4l6t5lXgsikt4yZiWivYF/MJRAFTZLOFjYUrEmkvCAed+GGlvzd5LEdz+9ocLdQd78pEJ9VltB3lEoIIV9m6UnjAIpwMfWCNPitllG+3Dj3LUzA0Fto8JdyTdXMfFiucusV+nqWVlW2fWjdySPlLHYXUaXbZFlDjb3Co3gREVbDFzl9P9KFXO0zICIy29Bsf1oiiCYx81vsNBJR7pRPY8U7yPEQZf3hgZhZKW8M2QSIrHxc5aB4qn8icRTx7d3KZzqplufbE+vqMxn41xsVSsBMYFJh/RzrLW8869seMZsEU4zjQcYjbDRoO/bd+CpG6knkwIPD8FCVNlBiaIVgFZzyL/oA/6CqZ+aT1llqiqNOzI3p03skfyXvps2Yy02Y8g8OR9Z81O4Uhr3P8wQ=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 264,
+    "totalTokenCount": 591,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "thoughtsTokenCount": 314,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "URb_aZHOE6Ptg8UPwr_TuAo"
+}
+
+2026-05-09T16:41:17.677+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.ai.gemini.service.QnAService         : Generated parsedResponse: **Spring** is an open-source, lightweight framework used to build enterprise-grade Java applications. 
+
+Its primary goal is to simplify Java development by providing a modular infrastructure that handles "plumbing" code, allowing developers to focus on business logic.
+
+### Key Features:
+*   **Inversion of Control (IoC) and Dependency Injection (DI):** Instead of objects creating their own dependencies, the framework manages and "injects" them at runtime. This makes code more modular and easier to test.
+*   **Aspect-Oriented Programming (AOP):** Allows developers to separate cross-cutting concerns (like logging, security, or transaction management) from the main business logic.
+*   **Comprehensive Ecosystem:** Spring includes a vast suite of modules, such as:
+    *   **Spring Boot:** Simplifies configuration to create stand-alone, production-ready applications quickly.
+    *   **Spring MVC:** A framework for building web applications and RESTful APIs.
+    *   **Spring Security:** Provides robust authentication and authorization.
+    *   **Spring Data:** Simplifies access to databases (SQL and NoSQL).
+
+In short, Spring is the industry standard for Java development because it promotes **decoupled code, faster development cycles, and high scalability.**
+2026-05-09T16:41:17.677+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-6] c.n.a.g.controller.GeminiAIController    : Response sent successfully
+2026-05-09T16:41:55.683+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-5] c.n.a.g.controller.GeminiAIController    : Received question: what is api?
+2026-05-09T16:41:55.683+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-5] c.n.ai.gemini.service.QnAService         : Received question: what is api?
+2026-05-09T16:41:59.674+05:30 DEBUG 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-5] c.n.ai.gemini.service.QnAService         : Full Gemini API Response: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "An **API** (Application Programming Interface) is a set of rules and protocols that allows different software applications to communicate with each other. \n\nIn simple terms, it acts as a **messenger** that takes a request from one system, tells another system what to do, and returns the response back to the first system.\n\n### A Simple Analogy: The Restaurant\n*   **You (the User):** Want to order food.\n*   **The Kitchen (the Server):** Prepares the food.\n*   **The API (the Waiter):** Takes your order to the kitchen and brings the food back to your table. You don’t need to know how the stove works; you just need to know how to talk to the waiter.\n\n### Real-World Examples:\n1.  **Weather Apps:** Your phone app uses an API to \"ask\" a weather database for the current temperature.\n2.  **Pay with PayPal:** An e-commerce site uses an API to securely send your order total to PayPal and receive a confirmation of payment.\n3.  **Log in with Google/Facebook:** A website uses an API to verify your identity through your social media account.\n\n### Why it matters:\nAPIs allow developers to use existing functionality (like maps, payments, or data) without having to build it from scratch, making software development faster and more connected.",
+            "thoughtSignature": "ErIICq8IAQw51seuT6tfxuKtna1IUdjurBRroLel5uUlnWygRkj98uE38jAWd90QHlNg9JzxoxB3oYYyvF5sMWEqQyRfC/sIDg0RCDFTvE0rdTO8jlZXnmXaj2QfLghHyDKmeTi4od21fanagAi0etO7hdh4wVVl9/ejtSVix+itlxmeJGMOUdQjGC2fr2DTRbrJf9SAr8MrhnrB/YvA76EdvOYuyOn45RpoO4+iwbngodOCL/lKEq9MHo+ByilJsppjMQ32dEymj12k8RMFx/1y1lBZGctY62AQdN6bSZ+tWfF9eB9HRHp5LciOLw7RGWERdOkFbntCiXNJbEmK8pwZ3HHw+msZsuTAA/NunM+eakBoWtBNwN85QIT0R4daOzrYA2pLC1naTn6CXbKQUrAEG29H4JOQQX2BDl1RRYtJ2Vj/aalykwPM4kL9yuYG93dYN1dvLI9cfB5JxeJOz2xun+XyJA+1n+O9BfX0hTH/K+wY5x1sSd0ftNiMxDCrqpYcoXnjS2qsldWpKZL4dqCwANpSnFtMPkTgEjxOlc2ARSJXv2mPKeCTnDBeve8OjoCbYGN4NINbwrmVbmxeY1YJ5F8ASXQJMULcEy2m1q9+NFpNw/+rx2nuTFQbaBf+TDoWihjrME/J0lkeIYsZCCdjOQ3VDFlLdbO3s8TFKF++BLxSaTywU50gBtpo4uAmSK2ZTEyMM3D6xtbHBR/SY8Ntcb8ty+xervyirSCWqBafjm+3uk1DM3fMa10xvhZMMsE6fiIQcIAxBEyWB1iZ9+JxWIBcxj4dHPwT19EmqNUkrb2z1v1SnuXOsmWEP1DER72N0I+eGVYg2DOGZlf+W01J9BkkJN6ZiZ1Qay9xZJFWsFvAxkXx30rdaYFAdfspLwgS72dQB5mud9AJ2Zjcm1UqyHfrNL+s4e7/wEpQtSNm5UKViLMzwUsQEoEgYYqs8A7JIEsC111rG68UHaGqguc56y5kItxZQ/ZLL2jHKfysFMwfyM/+soUqJV13ZEMOSeasmViaWm9nFJXTNI3k/dEu9r1c3oQ5VUqfynzdGaO+L5zFet6EocU+/c7wA1+1Ho+XCfYdYjYtuWxyOUSBEUzDBjYjm2z/Z7VLHOxzEcOPFjZjEaP+Qd8v5iieyJupuBZjZ3Yh+7ayS6zhMMLo6ZZKbTvpOvQ9C3cDWB0o+7YZwud7fRIrf3TJJ45vQbkgYpLVDdt3BiH8WQ6+vJwzLxqCVjlQLyLZEAcgHZt7W4/4r9lbEOhI96suolR577uzk3lbOfsmeGJuQCqdB7KaRQkt3Cwe+CNrah8ZU5ScyC53jIHoxiXLSXQUCbYIkvdFCl2cnBtXtzgPvMbBT66cMquZB1q9vZdVZoFs8wEzVBV2CGWvFncsw/qSmsfTHdhFtgUqqtBY2cJmuses7nhdaHISM5ck"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 13,
+    "candidatesTokenCount": 288,
+    "totalTokenCount": 526,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 13
+      }
+    ],
+    "thoughtsTokenCount": 225,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "exb_aZ_jOPCbjuMPv66b2AI"
+}
+
+2026-05-09T16:41:59.678+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-5] c.n.ai.gemini.service.QnAService         : Generated parsedResponse: An **API** (Application Programming Interface) is a set of rules and protocols that allows different software applications to communicate with each other. 
+
+In simple terms, it acts as a **messenger** that takes a request from one system, tells another system what to do, and returns the response back to the first system.
+
+### A Simple Analogy: The Restaurant
+*   **You (the User):** Want to order food.
+*   **The Kitchen (the Server):** Prepares the food.
+*   **The API (the Waiter):** Takes your order to the kitchen and brings the food back to your table. You don’t need to know how the stove works; you just need to know how to talk to the waiter.
+
+### Real-World Examples:
+1.  **Weather Apps:** Your phone app uses an API to "ask" a weather database for the current temperature.
+2.  **Pay with PayPal:** An e-commerce site uses an API to securely send your order total to PayPal and receive a confirmation of payment.
+3.  **Log in with Google/Facebook:** A website uses an API to verify your identity through your social media account.
+
+### Why it matters:
+APIs allow developers to use existing functionality (like maps, payments, or data) without having to build it from scratch, making software development faster and more connected.
+2026-05-09T16:41:59.678+05:30  INFO 34436 --- [gemini-chatbot-service] [http-nio-8117-exec-5] c.n.a.g.controller.GeminiAIController    : Response sent successfully

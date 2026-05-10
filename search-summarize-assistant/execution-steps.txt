@@ -1,0 +1,17 @@
+http://localhost:8116/swagger-ui/index.html
+
+http://localhost:8116/v3/api-docs
+To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+
+http://localhost:8116/actuator/info
+
+POST: http://localhost:8116/api/research/summarize
+request in body->raw:
+
+{
+  "content": "Spring WebFlux is a fully asynchronous, non-blocking reactive web framework introduced in Spring Framework 5.0 to handle high concurrency with fewer resources. Unlike Spring MVC, it is designed for event-driven systems—such as microservices—using Project Reactor for data streaming, supporting non-blocking back-pressure.",
+  "operation": "summarize"
+}
+
+Response:
+Spring WebFlux is a reactive, non-blocking web framework designed for high-concurrency systems. It leverages Project Reactor to provide efficient asynchronous data streaming and back-pressure management with minimal resource overhead.

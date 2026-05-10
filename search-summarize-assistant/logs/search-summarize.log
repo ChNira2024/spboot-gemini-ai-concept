@@ -1,0 +1,377 @@
+2026-05-09T00:36:11.707+05:30  INFO 21680 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Starting SearchSummarizeAssistantApplication using Java 21.0.10 with PID 21680 (C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant\target\classes started by niran in C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant)
+2026-05-09T00:36:11.709+05:30 DEBUG 21680 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T00:36:11.710+05:30  INFO 21680 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T00:36:13.304+05:30  INFO 21680 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8116 (http)
+2026-05-09T00:36:13.317+05:30  INFO 21680 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T00:36:13.317+05:30  INFO 21680 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T00:36:13.390+05:30  INFO 21680 --- [search-summarize-assistant] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T00:36:13.391+05:30  INFO 21680 --- [search-summarize-assistant] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1623 ms
+2026-05-09T00:36:13.835+05:30  WARN 21680 --- [search-summarize-assistant] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'researchController' defined in file [C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant\target\classes\com\niranjana\search\summarize\controller\ResearchController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'researchServiceImpl': Injection of autowired dependencies failed
+2026-05-09T00:36:13.840+05:30  INFO 21680 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-05-09T00:36:13.860+05:30  INFO 21680 --- [search-summarize-assistant] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-05-09T00:36:13.883+05:30 ERROR 21680 --- [search-summarize-assistant] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'researchController' defined in file [C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant\target\classes\com\niranjana\search\summarize\controller\ResearchController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'researchServiceImpl': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1228) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1194) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1130) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:991) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.14.jar:3.5.14]
+	at com.niranjana.search.summarize.SearchSummarizeAssistantApplication.main(SearchSummarizeAssistantApplication.java:13) ~[classes/:na]
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'researchServiceImpl': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:515) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1459) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1770) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791) ~[spring-beans-6.2.18.jar:6.2.18]
+	... 21 common frames omitted
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'gemini.api.url' in value "${gemini.api.url}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:298) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:131) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:114) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:293) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:264) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:186) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:970) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1675) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:784) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:767) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:509) ~[spring-beans-6.2.18.jar:6.2.18]
+	... 33 common frames omitted
+
+2026-05-09T00:36:56.808+05:30  INFO 31808 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Starting SearchSummarizeAssistantApplication using Java 21.0.10 with PID 31808 (C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant\target\classes started by niran in C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant)
+2026-05-09T00:36:56.810+05:30 DEBUG 31808 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T00:36:56.811+05:30  INFO 31808 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T00:36:58.227+05:30  INFO 31808 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8116 (http)
+2026-05-09T00:36:58.238+05:30  INFO 31808 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T00:36:58.239+05:30  INFO 31808 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T00:36:58.306+05:30  INFO 31808 --- [search-summarize-assistant] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T00:36:58.307+05:30  INFO 31808 --- [search-summarize-assistant] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1457 ms
+2026-05-09T00:36:58.726+05:30  WARN 31808 --- [search-summarize-assistant] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'researchController' defined in file [C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant\target\classes\com\niranjana\search\summarize\controller\ResearchController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'researchServiceImpl': Injection of autowired dependencies failed
+2026-05-09T00:36:58.733+05:30  INFO 31808 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-05-09T00:36:58.753+05:30  INFO 31808 --- [search-summarize-assistant] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-05-09T00:36:58.773+05:30 ERROR 31808 --- [search-summarize-assistant] [main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'researchController' defined in file [C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant\target\classes\com\niranjana\search\summarize\controller\ResearchController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'researchServiceImpl': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1228) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1194) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1130) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:991) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.14.jar:3.5.14]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.14.jar:3.5.14]
+	at com.niranjana.search.summarize.SearchSummarizeAssistantApplication.main(SearchSummarizeAssistantApplication.java:13) ~[classes/:na]
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'researchServiceImpl': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:515) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1459) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:606) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1770) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791) ~[spring-beans-6.2.18.jar:6.2.18]
+	... 21 common frames omitted
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'GEMINI_API_KEY' in value "${GEMINI_API_KEY}" <-- "${gemini.api.key}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:298) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:131) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:114) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:293) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:264) ~[spring-core-6.2.18.jar:6.2.18]
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:186) ~[spring-context-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:970) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1675) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:784) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:767) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-6.2.18.jar:6.2.18]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:509) ~[spring-beans-6.2.18.jar:6.2.18]
+	... 33 common frames omitted
+
+2026-05-09T00:38:12.333+05:30  INFO 16120 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Starting SearchSummarizeAssistantApplication using Java 21.0.10 with PID 16120 (C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant\target\classes started by niran in C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant)
+2026-05-09T00:38:12.336+05:30 DEBUG 16120 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T00:38:12.338+05:30  INFO 16120 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T00:38:13.801+05:30  INFO 16120 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8116 (http)
+2026-05-09T00:38:13.816+05:30  INFO 16120 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T00:38:13.816+05:30  INFO 16120 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T00:38:13.877+05:30  INFO 16120 --- [search-summarize-assistant] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T00:38:13.878+05:30  INFO 16120 --- [search-summarize-assistant] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1486 ms
+2026-05-09T00:38:15.003+05:30  INFO 16120 --- [search-summarize-assistant] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-05-09T00:38:15.075+05:30  INFO 16120 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8116 (http) with context path '/'
+2026-05-09T00:38:15.087+05:30  INFO 16120 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Started SearchSummarizeAssistantApplication in 3.249 seconds (process running for 3.587)
+2026-05-09T00:38:15.176+05:30  WARN 16120 --- [search-summarize-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-09T00:38:15.179+05:30  WARN 16120 --- [search-summarize-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-09T00:38:15.180+05:30  INFO 16120 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : SearchSummarizeAssistantApplication is started...
+2026-05-09T00:41:55.417+05:30  INFO 16120 --- [search-summarize-assistant] [http-nio-8116-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-09T00:41:55.417+05:30  INFO 16120 --- [search-summarize-assistant] [http-nio-8116-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-09T00:41:55.417+05:30  INFO 16120 --- [search-summarize-assistant] [http-nio-8116-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-09T00:45:32.517+05:30  INFO 16120 --- [search-summarize-assistant] [http-nio-8116-exec-6] c.n.s.s.controller.ResearchController    : ResearchController class, processContent method: ResearchRequest [content=Spring WebFlux is a fully asynchronous, non-blocking reactive web framework introduced in Spring Framework 5.0 to handle high concurrency with fewer resources. Unlike Spring MVC, it is designed for event-driven systems—such as microservices—using Project Reactor for data streaming, supporting non-blocking back-pressure., operation=summarize]
+2026-05-09T00:45:32.517+05:30  INFO 16120 --- [search-summarize-assistant] [http-nio-8116-exec-6] c.n.s.s.s.impl.ResearchServiceImpl       : Processing request with operation: summarize
+2026-05-09T00:45:37.316+05:30 DEBUG 16120 --- [search-summarize-assistant] [http-nio-8116-exec-6] c.n.s.s.s.impl.ResearchServiceImpl       : Received response from Gemini API, length: 2911
+2026-05-09T00:45:37.316+05:30 DEBUG 16120 --- [search-summarize-assistant] [http-nio-8116-exec-6] c.n.s.s.s.impl.ResearchServiceImpl       : Full RAW Response {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Spring WebFlux is a reactive, non-blocking web framework designed for high-concurrency systems. It leverages Project Reactor to provide efficient asynchronous data streaming and back-pressure management with minimal resource overhead.",
+            "thoughtSignature": "EoUMCoIMAQw51segfFCKSBGNnPzmtTiYBXS4B0eVVtJ/LNmGajNUkxwfpbHKnYWzdMPYy5iKHW71orh8EnSamssD5SHJgUcShfMWQqTqp7BJ74BKivsOE7EyQPUaJjOOn9OIrqiumi10f69ABaDopbgS6x8KGPkRmjJKH+TodqkXKTKMaj+PQgzY+imVnM74F1iRipnDLLpCXgkstMTlUm9ZKYHElqFFbQdnB2He4T7j5SO/5Wk28aalkY+2Jk+r7sCVV1iqSOYEoEiaZDpoVXp9W/4ANWl3Wx5ffIR1PfAlThx4fWxvTe+R6fbb8CdaAc3Y4HwvCqS/dhwOkZTeeQ/LshOE3SZkyvbM583ZJaOLVuaFJ2u850vJPWqQOzesOUrNzgLt2hoibCBrVRUQSN5jr+uSXO1juAORUgf1wXw8Y0sv9bf5ntQNvr3JsUoucEuty4EIVtKeFuBgCMHc7pQqspcyXQpeqglXoDH4mHkRsWg/zAovYfkSnYBRxVTqFtn37cbzulIp8xvQKxzDnzjLX0tm3hpgUJGUjLHGGg920EplyiR1HB+7p62SVuxU0fiIQlmwMZ20c7v7Xy/79zuQIXmh66QQvDtc+QD0CXPBguXwKvczilGZaTahEsBU1PIAMTwrktoLftCQ+ge5Nm2dQlDbptB/jkVd7em3sTuyLe7zJA4DxX0CSkoWV1QtDTfwvvvwzYkKIEQ1jmcR3pFnksznjaNuj8r1wxbnvVoPqGwzjONpvgRzU4ridvvX2aYVKLltwbSoFeRc+WEjdFHlcCWo6RS7CMIlF86oBG0L2Yfh8nyBs0r4Ma87DQePUbMriL2pHoiSEGcLt6awpn9mKe4s1/qH7LczCOx3lDQKsVjpHzZuhARy8Ui7mOmzEgSKT1s/EW+SKUOxHN+U4O+JI4aKe/2bM7eP8t/35VIS1OLWZJ0DXxYIPO6Pmvg+W+KfoyEnC/3QP4Chvj7wZFB9mkP8nQMfkFtaYjOh1am2O1l0N/CtDpDdIGzyP7XUv4kHM/DaX6r/vmOLST6dyHP6OlWfX6yTJYkQ/zSwrWqArBM0dIiFWom0J8GHkj25ebw4KgCgd+GlzrQPLhQ9YBx4FXG9ZMnKAl7OeySAvv2phssohiC3qd1a9uOS/qWM2dinnOruOvPC7H7aM5j1ScisL549F9dHBjBnea60akAaI5S5sLLIDV46co87Fcl5j20p0pP88ije1u+Nm4k13g3NOXLPSDfTr691ESyhR1sZ2UCC2JHJvdN1rEqolwZVshQUGXBYgwy8OCFvADe+ezDvjxSBu3zMxf9p2w4hFh/J4Fb75OxyLRcvkwZV+X0cNzmP0oYb0A7FN/kz8y8NRN/68H6b7ZX5+HH5OD/6chdGgCKLsc3wClxOnJrpDSFTYm2u+iPYdCaroH6T2ZL+C7eTXCCommVJzIQxE6POUa8ubL6hABl3EyCxJv07m215VxyClKaTLottmBtAqXmGt1r/iDhVpBWgi3qNHUxHtxTwLg0nvuXf88xYe3UzDdX6F01v6yN11YmNBL+If5YDyF30IfZI9gGmOWqZ5L7BcGcZC0sDr087z+OhJvC6UDdO8wzMebBJcgxj/9+GSgmDF1TuhclDFdy2oyjKqBCtsWLIGGaUSfSQi/iwk4Y0l2NGC74NbFVcjURiMS8ZK9txcpWTzNdMRUQo+wwoIOOJNMxDhEBUxsnFNSk1a+iTlZNKpEqvOfAlUOI+5v9+XeqjecYPbNIWV60hnF6w6XYa9Wz/rlvUw2eq4Mz/TTlMUPKFNvMwPJcHUpRgTQ5eE5f0bnnwShb3bYzyy1MbgJMGU0hiNf0FjBprz0bQjzMo25eO/lF98UHJjZ6VxCClkZ3ZEEWuzxyI/ZmNV0/DGN7v/Q37LRTJ3meJO/aEoXxC1IuKi1geEl39/dtY0a85vlbYTbFzfP7YTlweIsfm8lhS2y7dRI5ZgVkyFABcMRk8/I0VBuDT6LSVqEv+9+UEQodX95dBunkPKB3dtvu0cSVc4qHR/Ko3rQRcoPmsWSFlAs5LSHEMs3tVy1g="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 69,
+    "candidatesTokenCount": 40,
+    "totalTokenCount": 441,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 69
+      }
+    ],
+    "thoughtsTokenCount": 332,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "Vjb-aZqlH-bjjuMPzrz_sAE"
+}
+
+2026-05-09T00:45:37.340+05:30  INFO 16120 --- [search-summarize-assistant] [http-nio-8116-exec-6] c.n.s.s.s.impl.ResearchServiceImpl       : parsedResponse Spring WebFlux is a reactive, non-blocking web framework designed for high-concurrency systems. It leverages Project Reactor to provide efficient asynchronous data streaming and back-pressure management with minimal resource overhead.
+2026-05-09T00:45:37.340+05:30  INFO 16120 --- [search-summarize-assistant] [http-nio-8116-exec-6] c.n.s.s.s.impl.ResearchServiceImpl       : Response generated successfully
+2026-05-09T01:18:40.442+05:30  INFO 28456 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Starting SearchSummarizeAssistantApplication using Java 21.0.10 with PID 28456 (C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant\target\classes started by niran in C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant)
+2026-05-09T01:18:40.444+05:30 DEBUG 28456 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T01:18:40.446+05:30  INFO 28456 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T01:18:41.893+05:30  INFO 28456 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8116 (http)
+2026-05-09T01:18:41.906+05:30  INFO 28456 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T01:18:41.907+05:30  INFO 28456 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T01:18:41.967+05:30  INFO 28456 --- [search-summarize-assistant] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T01:18:41.968+05:30  INFO 28456 --- [search-summarize-assistant] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1473 ms
+2026-05-09T01:18:43.047+05:30  INFO 28456 --- [search-summarize-assistant] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-05-09T01:18:43.141+05:30  INFO 28456 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8116 (http) with context path '/'
+2026-05-09T01:18:43.154+05:30  INFO 28456 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Started SearchSummarizeAssistantApplication in 3.22 seconds (process running for 3.544)
+2026-05-09T01:18:43.238+05:30  WARN 28456 --- [search-summarize-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-09T01:18:43.239+05:30  WARN 28456 --- [search-summarize-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-09T01:18:43.240+05:30  INFO 28456 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : SearchSummarizeAssistantApplication is started...
+2026-05-09T01:30:03.551+05:30  INFO 28456 --- [search-summarize-assistant] [http-nio-8116-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-09T01:30:03.551+05:30  INFO 28456 --- [search-summarize-assistant] [http-nio-8116-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-09T01:30:03.563+05:30  INFO 28456 --- [search-summarize-assistant] [http-nio-8116-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 12 ms
+2026-05-09T01:36:22.036+05:30  INFO 28456 --- [search-summarize-assistant] [http-nio-8116-exec-9] c.n.s.s.controller.ResearchController    : ResearchController class, processContent method: ResearchRequest [content=Spring WebFlux is a fully asynchronous, non-blocking reactive web framework introduced in Spring Framework 5.0 to handle high concurrency with fewer resources. Unlike Spring MVC, it is designed for event-driven systems—such as microservices—using Project Reactor for data streaming, supporting non-blocking back-pressure., operation=summarize]
+2026-05-09T01:36:22.037+05:30  INFO 28456 --- [search-summarize-assistant] [http-nio-8116-exec-9] c.n.s.s.s.impl.ResearchServiceImpl       : Processing request with operation: summarize
+2026-05-09T01:36:26.352+05:30 DEBUG 28456 --- [search-summarize-assistant] [http-nio-8116-exec-9] c.n.s.s.s.impl.ResearchServiceImpl       : Received response from Gemini API, length: 2293
+2026-05-09T01:36:26.352+05:30 DEBUG 28456 --- [search-summarize-assistant] [http-nio-8116-exec-9] c.n.s.s.s.impl.ResearchServiceImpl       : Full RAW Response {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Spring WebFlux is an asynchronous, non-blocking reactive framework introduced in Spring 5.0, optimized for high-concurrency microservices using Project Reactor.",
+            "thoughtSignature": "EuwICukIAQw51sf/SM+WRVlAgaRuZTpyNk2tfAkhRcoBXe/nYb0oI0qTKujHAbFclM7XHHK5cJW9NI/1TVr/JzRjdm8TDvoiKG7MKjAZmA+6HBOesg5Oj/1qlQmhzNS7mUfUrqpTt7/aDCISaGnlc2AiEqrwjESrYV1242dLBpSVOYB0qRhEs1LEU34UMoR0PD+VxblBm3pYf4sEABEJk02FhAcwmak4bfe3AvZ0EoEjHDuesWYYfe1kS01FyyrrqS4ZSI/0Vb4ioiiYZ+SwAYlV0LnmLriU3Rf2SvkmY0N+CHoIXALnWDyrCzETMd5Ha4ZGu1St48btw9ChAvLjtNlv/8YzljkEfL5IBVKNptBVB0FKslk8DY0wenxWsDjoOLwaud+KjJcjSjb9fzguwAckcTesKjWnpQcvA23+QoTZlv0s8qRzAEjQuREP8s7NcbL1MGnutd7GqRJTgJ//50HZS0Vgr4YoWHzrL0FdzkuNwuexQY8ahbH3Z+gW1bZdJAhvpl0k1YOYUIctibF7VQhLSUFxENWYZoGBWMYAipIzLEzDBrX7wzSONrv2E00KrCBUv3c5mE9L1A5wUCTgn1p4rRIP6LKSYM/pqjUYOBDMilonqanD7/kAk2eUm97skzMHSUS6nM9XVKyY0tHs0891Jdr1F5ymzXLAm+qLC1NK/UsT5Ck4ITBXfDmIhwJN4GcMDuCbCDjGa85VZIGdLO/POyaxLo0BwuuiFiz4GBvAKnfp+uvPqi4wsn9b1KVcvhJjj7Oel/62uMR57zsHP98y08CJFelpItm/Xen1l36VY1DMLRJA4nv5AKgauS/H0w5u8+4tjoiZzNK22YS2otzhI8cfRKeMC1OaScTsF511oh8DaL+xZStYuoOjBrYPP88SbnE4r5HNBfUXySwtpB4xJtcHfL5DT8gZ1PeOrG372WzglVTU652/8hQw0j+Or+Go03bWp0UPuG++LLavdN3EGfofCMn/5HPFhWBQOzv9RJLgLD7cvO8tMmLkO/OUaNXoXnqY+QFimyzASm/pOZV8uGRy2V0+TYKCeuG8lfsvDqiNpZanlzaugC4Gukx+mwFE5nO2B1iiw8o5t4yzELmovZRu2XcUFMeMNkE9FThC5VCemtWs7EFCVlGtpjVRAWHtVCiCG8Od7FS4ACIuaI7Q0cN4G4GSxylygmN1W7FmpYwIHgI4zxjM6ynnQ7O5jCOyFLKbn7ukuMOXxAfuOUHqINZDI0pmZ/6ArMaH99fXy3IRrjDcZByr/o3M2zKB91oV2Ol4PTvwdqq59pGQ7wmN0bFPg/+4Ben/rn1m3yVVBOq6NQpP56foDUeTLsubE1ze2QmhB4lFlN0/KdRc+V/fngLGrL4ac8y+rcsBJ9I8Sq/JtPwjLVa5WoGDAd/4Izf5SDuGSb6mN5PJsP+hKNE8JpdwsW6Rgo467EQVrDmwvynkwxPJSDt1xpAEUGBz/aUu5L8R2I+8bkfgEq87TZdhf6B4vwvKkYaO7lawRQ=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 69,
+    "candidatesTokenCount": 32,
+    "totalTokenCount": 350,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 69
+      }
+    ],
+    "thoughtsTokenCount": 249,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "P0L-abW-OvCbjuMPv66b2AI"
+}
+
+2026-05-09T01:36:26.375+05:30  INFO 28456 --- [search-summarize-assistant] [http-nio-8116-exec-9] c.n.s.s.s.impl.ResearchServiceImpl       : parsedResponse is:  Spring WebFlux is an asynchronous, non-blocking reactive framework introduced in Spring 5.0, optimized for high-concurrency microservices using Project Reactor.
+2026-05-09T01:36:26.375+05:30  INFO 28456 --- [search-summarize-assistant] [http-nio-8116-exec-9] c.n.s.s.s.impl.ResearchServiceImpl       : Response generated successfully
+2026-05-09T01:37:59.389+05:30  INFO 19300 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Starting SearchSummarizeAssistantApplication using Java 21.0.10 with PID 19300 (C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant\target\classes started by niran in C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant)
+2026-05-09T01:37:59.392+05:30 DEBUG 19300 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T01:37:59.392+05:30  INFO 19300 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T01:38:00.963+05:30  INFO 19300 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8116 (http)
+2026-05-09T01:38:00.983+05:30  INFO 19300 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T01:38:00.983+05:30  INFO 19300 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T01:38:01.035+05:30  INFO 19300 --- [search-summarize-assistant] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T01:38:01.036+05:30  INFO 19300 --- [search-summarize-assistant] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1596 ms
+2026-05-09T01:38:02.131+05:30  INFO 19300 --- [search-summarize-assistant] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-05-09T01:38:02.214+05:30  INFO 19300 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8116 (http) with context path '/'
+2026-05-09T01:38:02.228+05:30  INFO 19300 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Started SearchSummarizeAssistantApplication in 3.382 seconds (process running for 3.722)
+2026-05-09T01:38:02.311+05:30  WARN 19300 --- [search-summarize-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-09T01:38:02.314+05:30  WARN 19300 --- [search-summarize-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-09T01:38:02.314+05:30  INFO 19300 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : SearchSummarizeAssistantApplication is started...
+2026-05-09T01:38:18.125+05:30  INFO 19300 --- [search-summarize-assistant] [http-nio-8116-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-09T01:38:18.125+05:30  INFO 19300 --- [search-summarize-assistant] [http-nio-8116-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-09T01:38:18.125+05:30  INFO 19300 --- [search-summarize-assistant] [http-nio-8116-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-09T01:51:24.029+05:30  INFO 26936 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Starting SearchSummarizeAssistantApplication using Java 21.0.10 with PID 26936 (C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant\target\classes started by niran in C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant)
+2026-05-09T01:51:24.030+05:30 DEBUG 26936 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T01:51:24.031+05:30  INFO 26936 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T01:51:25.434+05:30  INFO 26936 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8116 (http)
+2026-05-09T01:51:25.447+05:30  INFO 26936 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T01:51:25.447+05:30  INFO 26936 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T01:51:25.502+05:30  INFO 26936 --- [search-summarize-assistant] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T01:51:25.502+05:30  INFO 26936 --- [search-summarize-assistant] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1424 ms
+2026-05-09T01:51:26.519+05:30  INFO 26936 --- [search-summarize-assistant] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-05-09T01:51:26.591+05:30  INFO 26936 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8116 (http) with context path '/'
+2026-05-09T01:51:26.602+05:30  INFO 26936 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Started SearchSummarizeAssistantApplication in 2.987 seconds (process running for 3.258)
+2026-05-09T01:51:26.681+05:30  WARN 26936 --- [search-summarize-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-09T01:51:26.682+05:30  WARN 26936 --- [search-summarize-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-09T01:51:26.683+05:30  INFO 26936 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : SearchSummarizeAssistantApplication is started...
+2026-05-09T01:51:49.855+05:30  INFO 26936 --- [search-summarize-assistant] [http-nio-8116-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-09T01:51:49.870+05:30  INFO 26936 --- [search-summarize-assistant] [http-nio-8116-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-09T01:51:49.870+05:30  INFO 26936 --- [search-summarize-assistant] [http-nio-8116-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-09T01:53:35.956+05:30  INFO 7060 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Starting SearchSummarizeAssistantApplication using Java 21.0.10 with PID 7060 (C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant\target\classes started by niran in C:\EmbarkX\smart-search-summarize-assistant\search-summarize-assistant)
+2026-05-09T01:53:35.958+05:30 DEBUG 7060 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T01:53:35.959+05:30  INFO 7060 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T01:53:37.317+05:30  INFO 7060 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8116 (http)
+2026-05-09T01:53:37.328+05:30  INFO 7060 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T01:53:37.329+05:30  INFO 7060 --- [search-summarize-assistant] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T01:53:37.386+05:30  INFO 7060 --- [search-summarize-assistant] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T01:53:37.387+05:30  INFO 7060 --- [search-summarize-assistant] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1382 ms
+2026-05-09T01:53:38.446+05:30  INFO 7060 --- [search-summarize-assistant] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-05-09T01:53:38.527+05:30  INFO 7060 --- [search-summarize-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8116 (http) with context path '/'
+2026-05-09T01:53:38.540+05:30  INFO 7060 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : Started SearchSummarizeAssistantApplication in 3.002 seconds (process running for 3.278)
+2026-05-09T01:53:38.613+05:30  WARN 7060 --- [search-summarize-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-09T01:53:38.616+05:30  WARN 7060 --- [search-summarize-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-09T01:53:38.616+05:30  INFO 7060 --- [search-summarize-assistant] [main] .s.s.SearchSummarizeAssistantApplication : SearchSummarizeAssistantApplication is started...
+2026-05-09T01:53:54.547+05:30  INFO 7060 --- [search-summarize-assistant] [http-nio-8116-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-09T01:53:54.559+05:30  INFO 7060 --- [search-summarize-assistant] [http-nio-8116-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-09T01:53:54.559+05:30  INFO 7060 --- [search-summarize-assistant] [http-nio-8116-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-09T01:53:54.976+05:30  INFO 7060 --- [search-summarize-assistant] [http-nio-8116-exec-2] c.n.s.s.controller.ResearchController    : ResearchController class, processContent method: ResearchRequest [content=A REST client is a software tool or library used to send requests to a REST API and receive responses, typically over HTTP. Think of it like a specialized web browser that "talks" to servers in code (JSON or XML) instead of showing you a website. , operation=summarize]
+2026-05-09T01:53:54.976+05:30  INFO 7060 --- [search-summarize-assistant] [http-nio-8116-exec-2] c.n.s.s.s.impl.ResearchServiceImpl       : Processing request with operation: summarize
+2026-05-09T01:53:59.545+05:30 DEBUG 7060 --- [search-summarize-assistant] [http-nio-8116-exec-2] c.n.s.s.s.impl.ResearchServiceImpl       : Received response from Gemini API, length: 2316
+2026-05-09T01:53:59.545+05:30 DEBUG 7060 --- [search-summarize-assistant] [http-nio-8116-exec-2] c.n.s.s.s.impl.ResearchServiceImpl       : Full RAW Response {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "A REST client is a tool or library that communicates with APIs by sending HTTP requests and receiving data in formats like JSON or XML.",
+            "thoughtSignature": "EpAJCo0JAQw51scPK0Kc5SXiqfBdKL8VTp1SPErLSDs0zc6j7GT3s4StbHnG1fM+7LluQeBrPVSWdoty+UtvKevwkCiE9L/kOK4oE45aXkUMd3zP7YsAv+qOokNEX2hfutz3tWfwkyKGnRQfd/VuQPXXBQFBqNpqffnbNxVfoH/fUJ+fBDZQgiD+N2AOPZws98xmiliCy6etVe1DlCYIOLE8aYufQcxWZXAwyXbM1mNl+LMUPPxDN/+DYQV+824hm/qSqmUgzkAEn26cJqIgOmTVL+IFh1Jwm7RXW8bSJZLNts9pwUtTYCwe0PDBkQyW49lXNHyRJXAZyhu2aQruwzotThbUyIPktiOrjQWSpPK/2qrerzyJg99dYHVRm88yU+/9aj6z2gADMrF29rDMRq+eqRND+2Azh6CqaBFscNoUNWpgHj0Xs2QkOASx/HHEh5fND1F55/3oiPRtwadHn4w2n+gW+5KM7ciTB9Kc3O53Lv6c+h98JtH2bisBOJQ0EWte4JNZM+Ze0AoCQXTERLX6XRHFE3ZS1o/qD52sk4FzJnWrDt2wLPzalOaOzquHJNUJTXEaiR6qlqVLxSEN0PIkupCsjGAEiGtQuomoUBe4hbpbCMXmL0lpi2X6QpU3LTDUXv/NAV8ABxtYsHObsBimar+n9cyYpAHyj8qBh952SLlkk+yFYrKmlBqLwI6qZh8ZUiiBC3tXKnDst7e0wUgoxKN0RKhE0NkLYgkjRya3vN/h9qhNWJG2EgchaD5Gnc2miMbO3wDPgaGL80IUe/CFo5gk1LmL9kWjmpL6Yc23fZiigwcmjISZnohNpwc9SkdkgXG2pZS7T5Q4iLLo7u/+gBZsSCHUtUYTkY5064nnlLnFGm+BGjQbAAGa36nJ0LpN4pjL8sywC81ymbd5K8pD5YXQ0avfGk01amXQxICT66kjjPc+scnLE74U0Hw8Z3xAEc2bMTByw1L8Z1hnb8UNeK2Wyn/PjmWSAJ05HVZOHvYqUyUmCFH8Rm/sfKZI+eeCrpP/2EG6wDaOUBvqhC5l4f0pMWK6ZlA4SdwuA8Q8HR5ondTyJ7CAfW09tKGTZNPwzBvFl1e5NFUkSyoXglQ2KT6eb5LZ8tAg7DMnjqTITjP/2IhXKQcoWn++Oh8uB9HJSqbMobRZI4rEvjZCCCu5mzxUy81/chQEVtO1mlRLpcTNNGN9ERYQU1WSIIrmjFmT5c6f4B6rSlR2+aOOLYgDW7uFyaBeU5h3Knp7btA9aa4V5QuWnQkCowMiqI04zX/ZUVCrVuzD0GCi/glQIEa7nVzjIGeMpO8esGrBe+ObFbAnrW926krM3lcEhVsRjLaaEU6boNv8NHSK3VfzhAJSlaFXsPno6mufnWcKAFig+ZBuUsk8NVCP4V49FXVsJzgi3H5Mb1qgErsrEJXBjfOxFbyRPGzVaQTwO0qZZhsLAx+bsu96QcZ6Kcw7Gl/OfWA9n0OYbPwh3xMcFdmyj5hIO1i0m75sZ2Aj/WkFuKsE+3IaBzmvzSInqUbeOTchiuw/H9lMw8SppiuQhUQSouQOQQ=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 62,
+    "candidatesTokenCount": 26,
+    "totalTokenCount": 366,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 62
+      }
+    ],
+    "thoughtsTokenCount": 278,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "XUb-abnHGNXkjuMP5c-JoQk"
+}
+
+2026-05-09T01:53:59.577+05:30  INFO 7060 --- [search-summarize-assistant] [http-nio-8116-exec-2] c.n.s.s.s.impl.ResearchServiceImpl       : parsedResponse is:  A REST client is a tool or library that communicates with APIs by sending HTTP requests and receiving data in formats like JSON or XML.
+2026-05-09T01:53:59.577+05:30  INFO 7060 --- [search-summarize-assistant] [http-nio-8116-exec-2] c.n.s.s.s.impl.ResearchServiceImpl       : Response generated successfully
+2026-05-09T01:54:42.305+05:30  INFO 7060 --- [search-summarize-assistant] [http-nio-8116-exec-1] c.n.s.s.controller.ResearchController    : ResearchController class, processContent method: ResearchRequest [content=A REST client is a software tool or library used to send requests to a REST API and receive responses, typically over HTTP. Think of it like a specialized web browser that "talks" to servers in code (JSON or XML) instead of showing you a website. , operation=summarize]
+2026-05-09T01:54:42.306+05:30  INFO 7060 --- [search-summarize-assistant] [http-nio-8116-exec-1] c.n.s.s.s.impl.ResearchServiceImpl       : Processing request with operation: summarize
+2026-05-09T01:54:44.443+05:30 DEBUG 7060 --- [search-summarize-assistant] [http-nio-8116-exec-1] c.n.s.s.s.impl.ResearchServiceImpl       : Received response from Gemini API, length: 2203
+2026-05-09T01:54:44.444+05:30 DEBUG 7060 --- [search-summarize-assistant] [http-nio-8116-exec-1] c.n.s.s.s.impl.ResearchServiceImpl       : Full RAW Response {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "A REST client is a tool or library that interacts with APIs by sending HTTP requests and receiving data responses (such as JSON or XML), acting like a specialized \"browser\" for developers.",
+            "thoughtSignature": "EpMICpAIAQw51sfz6PIrDm1OO2/2Nl7sqxVLJ1zEWUo5AcSfeJdunVfez1XpZ41dormIdJsM0kJdssdbg/uri+Dxzj9fHp4msHsPIaHYvywxNdQ8hi5pLWhHADOpGwvKI/Z/iUHH59Q5sVKW3q2pHfK0btSdUMTMliDSB3T4hwLzyACmZKSzHdYlOZHmXrj6FiWsyasUC70CrhjtmMVHsKp1LK8wB684qfuzV5EoR0LmxV4aj4g2pKmyMeMfU6FIMbCaA7eNFT2qgSO5TRzabWi2zGby7QUdN18pgWIoyQawlATUN6gPkqw2GJBuvVjN64ItNoA52CdqH/zRGKW8z7tSZYoNill0MIiOKUqBB+ccJ1oFJc13eUmtbr+C8A2Kk4TKp7vCMtHb2vrlgkpxD0uGJADv2LQzLA7d3/INRvIZWS8Rtdb09LnTZkZQHK2s5uuPunjV4MUst4X+cNF2XSChf8tSQsEw2pCuldn3yoSlCHz2rx6kgRNhtowfjqEFDVVklx4QvSqpOkilvDu6GLOb+pIK2NieiBe4vXsIQyDIuj1yGerMHORk83sTHReVLzHEWFYdLHFq2g4PUjvU65H+JLlwd+mU51zfGEX3mM4D1/pSQmpcMpwQaFdVtVnGJI1II7A+VIyeimlPRroYB2amqgTBLxh4uFeH30g7IiA6tnuZM2u65ANv5AGW+EaT3OfTjhE+ADm9IoIO5ipsf2nJuz1pS+XzRs6N57IwPhgi2fJple/r9RQ6Axp5C8kH+rK7Ug5Sw54SZqXrL/zyc3xrgsJfS8RBFbM8HA76RzIXedATe+QdC3qVldWdjqKCJ05fNBmFOiPT/GnH2lWJQ2mCUCIO8TXGccNXEKiB1sd/C3pfQqeKUOOXF7ts2krW78pSuJlG0FF0xmM3CMXoeluddhloIcvqvKxBpxT3MM2ImfUG2cHTbmbLgqGbuICgAiXtCRRSoYIKSWV/2/d7DoIVrm5Mh11n23vArSeCJ4IBzBqsM4LIrDEURG4Z+mJyv0qVKgKkigAQQcVFN8Cv3CtQ556O/TFLUJ//q5xxJw91XJ48cRrh3elwb0KOFpWuczIvKyAN29gAEmt/I/NpPZajlA8u4O4QIcm7QEk0+RXglCnVfSixYD8nzceB1QiSudrz3mgZAUE7HQ9oR/24YfAlOdUHuM74oE4xNFj58sbcNmk0Jc4RMcrOSQlgUIKrHIRrJibqG8tqBbALeeISSQbOU0Ge8XmEGcnC/m43DhKqp2g1oZF//k37az5ZEHyJnMByqdD7H65v94J7y52aUPPqRkt2DRaQ9hexLNEeNFdCzA1b00qohh9atmT8JJwRJZH4wk0D7tyjlID+bXMh+4zAjrWyVmkLrYt49hk69RHV4RCC6bc="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 62,
+    "candidatesTokenCount": 37,
+    "totalTokenCount": 340,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 62
+      }
+    ],
+    "thoughtsTokenCount": 241,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "ikb-aZvrH_Lg4-EPxP36mAo"
+}
+
+2026-05-09T01:54:44.446+05:30  INFO 7060 --- [search-summarize-assistant] [http-nio-8116-exec-1] c.n.s.s.s.impl.ResearchServiceImpl       : parsedResponse is:  A REST client is a tool or library that interacts with APIs by sending HTTP requests and receiving data responses (such as JSON or XML), acting like a specialized "browser" for developers.
+2026-05-09T01:54:44.446+05:30  INFO 7060 --- [search-summarize-assistant] [http-nio-8116-exec-1] c.n.s.s.s.impl.ResearchServiceImpl       : Response generated successfully

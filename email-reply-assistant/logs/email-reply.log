@@ -1,0 +1,86 @@
+2026-05-09T02:04:46.138+05:30  INFO 20448 --- [email-reply-assistant] [main] c.n.a.e.EmailReplyAssistantApplication   : Starting EmailReplyAssistantApplication using Java 21.0.10 with PID 20448 (C:\EmbarkX\smart-email-assistant\email-reply-assistant\target\classes started by niran in C:\EmbarkX\smart-email-assistant\email-reply-assistant)
+2026-05-09T02:04:46.145+05:30 DEBUG 20448 --- [email-reply-assistant] [main] c.n.a.e.EmailReplyAssistantApplication   : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T02:04:46.147+05:30  INFO 20448 --- [email-reply-assistant] [main] c.n.a.e.EmailReplyAssistantApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T02:04:47.637+05:30  INFO 20448 --- [email-reply-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8115 (http)
+2026-05-09T02:04:47.648+05:30  INFO 20448 --- [email-reply-assistant] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T02:04:47.649+05:30  INFO 20448 --- [email-reply-assistant] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T02:04:47.698+05:30  INFO 20448 --- [email-reply-assistant] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T02:04:47.698+05:30  INFO 20448 --- [email-reply-assistant] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1500 ms
+2026-05-09T02:04:48.744+05:30  INFO 20448 --- [email-reply-assistant] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-05-09T02:04:48.824+05:30  INFO 20448 --- [email-reply-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8115 (http) with context path '/'
+2026-05-09T02:04:48.838+05:30  INFO 20448 --- [email-reply-assistant] [main] c.n.a.e.EmailReplyAssistantApplication   : Started EmailReplyAssistantApplication in 3.099 seconds (process running for 3.369)
+2026-05-09T02:04:48.922+05:30  WARN 20448 --- [email-reply-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-09T02:04:48.923+05:30  WARN 20448 --- [email-reply-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-09T02:04:48.924+05:30  INFO 20448 --- [email-reply-assistant] [main] c.n.a.e.EmailReplyAssistantApplication   : EmailReplyAssistantApplication is started..........
+2026-05-09T02:06:13.344+05:30  INFO 20448 --- [email-reply-assistant] [http-nio-8115-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-09T02:06:13.344+05:30  INFO 20448 --- [email-reply-assistant] [http-nio-8115-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-09T02:06:13.344+05:30  INFO 20448 --- [email-reply-assistant] [http-nio-8115-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-09T02:07:45.080+05:30  INFO 31952 --- [email-reply-assistant] [main] c.n.a.e.EmailReplyAssistantApplication   : Starting EmailReplyAssistantApplication using Java 21.0.10 with PID 31952 (C:\EmbarkX\smart-email-assistant\email-reply-assistant\target\classes started by niran in C:\EmbarkX\smart-email-assistant\email-reply-assistant)
+2026-05-09T02:07:45.083+05:30 DEBUG 31952 --- [email-reply-assistant] [main] c.n.a.e.EmailReplyAssistantApplication   : Running with Spring Boot v3.5.14, Spring v6.2.18
+2026-05-09T02:07:45.085+05:30  INFO 31952 --- [email-reply-assistant] [main] c.n.a.e.EmailReplyAssistantApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T02:07:46.528+05:30  INFO 31952 --- [email-reply-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8115 (http)
+2026-05-09T02:07:46.540+05:30  INFO 31952 --- [email-reply-assistant] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T02:07:46.541+05:30  INFO 31952 --- [email-reply-assistant] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-05-09T02:07:46.601+05:30  INFO 31952 --- [email-reply-assistant] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T02:07:46.601+05:30  INFO 31952 --- [email-reply-assistant] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1475 ms
+2026-05-09T02:07:47.641+05:30  INFO 31952 --- [email-reply-assistant] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2026-05-09T02:07:47.713+05:30  INFO 31952 --- [email-reply-assistant] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8115 (http) with context path '/'
+2026-05-09T02:07:47.726+05:30  INFO 31952 --- [email-reply-assistant] [main] c.n.a.e.EmailReplyAssistantApplication   : Started EmailReplyAssistantApplication in 3.043 seconds (process running for 3.306)
+2026-05-09T02:07:47.816+05:30  WARN 31952 --- [email-reply-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-05-09T02:07:47.819+05:30  WARN 31952 --- [email-reply-assistant] [main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-05-09T02:07:47.819+05:30  INFO 31952 --- [email-reply-assistant] [main] c.n.a.e.EmailReplyAssistantApplication   : EmailReplyAssistantApplication is started..........
+2026-05-09T02:09:03.127+05:30  INFO 31952 --- [email-reply-assistant] [http-nio-8115-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-09T02:09:03.127+05:30  INFO 31952 --- [email-reply-assistant] [http-nio-8115-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-09T02:09:03.127+05:30  INFO 31952 --- [email-reply-assistant] [http-nio-8115-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-09T02:09:03.493+05:30  INFO 31952 --- [email-reply-assistant] [http-nio-8115-exec-4] c.n.a.e.c.EmailGeneratorController       : Received request to generate email. Tone: friendly
+2026-05-09T02:09:03.493+05:30  INFO 31952 --- [email-reply-assistant] [http-nio-8115-exec-4] c.n.a.e.s.i.EmailGeneratorServiceImpl    : Generated Prompt: You are an AI assistant that writes professional email replies.
+Generate a clear and concise reply to the following email.
+Do NOT include a subject line.
+Do NOT add any explanation outside the email.
+Use a friendly and polite tone.
+
+Original email:
+hi
+
+Reply:
+2026-05-09T02:09:07.490+05:30 DEBUG 31952 --- [email-reply-assistant] [http-nio-8115-exec-4] c.n.a.e.s.i.EmailGeneratorServiceImpl    : Full Gemini API Response: {
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello,\n\nThank you for reaching out. How can I help you today?\n\nBest regards,\n\n[Your Name]",
+            "thoughtSignature": "EvQICvEIAQw51sdL89kqz006CTMEKG6/hg0b3c43VmrDvWKUg6jhhlqTdh/cU8XCXDx5AOFc1DsXfItiBb6frcI/aaPUHyxbAa3bmuu2NHrkHumwmyVz3ALAQD89x8c+o3saIxDteStCny211ctfs3BQPZSANtbX8yFS7uxcQkjex10cBgy5Vshrq6Phm0RxRv2tVN6cD9FhHQYjdvSZEf/polEmvOly8PU770ynZrs/ow+YFixnTWfqI1i+oNgKpERt1hg8gRyGbsmj07OYwXvWMPGXrHOQtG41nhWFfbvz4p/JfaJogb5fGXUs4GZCPDfNyOFdxE6TuGNzFvmI/CnFUnmq7xfA25vkW7TFGfgYVWzuPPGSszFa4WfWIRsM8U6CdHMS7E5JkfxwxKwpkuLfElr3dbVmPXP231ISmts4G4FNBI/mDB2M5Kij3Iei7m8QtwFrldStZSjO/rVywe5vduqrHT0FSBhLoT3VWdaxe28Xf+FVyooGfXWXPe+rbrdGnCJrVQ91kAAQxX+DHHez1GH+uU5GhZ4xqDGfhayy6aUIjMx8KbrxmKBwKMsjBp8jVVXHzwXOJkiMvkbANP4CLCqMYuCX6puye0Rds10g314SwnmoECD7kws910zxuDXedQbm38QgNQZSsGJYdTRbDXlK7e4NCdZX90JXXQt15f0M6pQJFoAKaNEDsOXt+6IOql66gakuK1Rjf0SGl3r6vtn7mCBbin2Lgtr+JqOOLZo5o2wF3GMCcmPsyPTUw0Dxo+ZYFP0EFm0rcFku+FdvWQckhmkwuFfbX6LE+sud45BAh2/o3sJ0GHR1DwQuNBUFUnvMezFhm6CeKJoZBIGripo6zTFZV1xBPLe3MJwxXBF+HQnJFXNRTa2D3yjmRLNuifbqhUBcbiS4/+R4of7bzFfiXD6BdFPoLyXBshyzfXne/mm8bZ6YQh3hwEjygXwfvFfbf+FiHlebt2epCSpgBAD9yauHP9IqaBh1kED0wKbIPuPc+JzrmRqOLueXgsMVyDIfQS9D7MfKTMr/+x2fUslQhpuzsPJAslYUA++5shyvoW3+10vXeS2KNdZ3TRULeCW+qJBqTVDVmPzotXoYP4p2O69eP+Vp/ZFAEH/PSc3D24moip17FwBLCxD6ZCcpySRgbBMFQKs5h+ONw9QeeAvgl5chxQnzBPMldwMiCzsw9B/tjawsRQ1y/5mQr0NdPGuYqyUbhC2sIGpZYsjwyFUlCBLE31ASjCNZiB2zOrLvE6gqUDPjGPXaApfCVJjG96zIhNn6sWiWRt1XvbZH1ZkaKfmS2ipTtKHWfnSil7oNbqI2U+fbdgcKGpJl1/FT4NCx2ge4wAJg8l155cfKGsbmhOn1R/strWR1jK3tZokMuhKdTINi3sRcW4j5wWQlHXciWnhh4Z05sZQXVUkXK3GIZ2s+jeDyShiqyuKrJ6giKnckt0l08/usl6ojMIHng9ZdpV6cAJVdRxhciERCiw6HpIoS/k0aSJ8/G9DOZXRMjZkh"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 58,
+    "candidatesTokenCount": 25,
+    "totalTokenCount": 382,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 58
+      }
+    ],
+    "thoughtsTokenCount": 299,
+    "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3-flash-preview",
+  "responseId": "6Un-afOAIcDGjuMPzcaosQc"
+}
+
+2026-05-09T02:09:07.523+05:30  INFO 31952 --- [email-reply-assistant] [http-nio-8115-exec-4] c.n.a.e.s.i.EmailGeneratorServiceImpl    : Generated Email parsedResponse: Hello,
+
+Thank you for reaching out. How can I help you today?
+
+Best regards,
+
+[Your Name]
+2026-05-09T02:09:07.523+05:30  INFO 31952 --- [email-reply-assistant] [http-nio-8115-exec-4] c.n.a.e.c.EmailGeneratorController       : Email generated successfully

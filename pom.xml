@@ -1,0 +1,14 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.niranjana.ai</groupId>
+    <artifactId>gemini-ai-concept</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+
+    <modules>
+		<module>email-reply-assistant</module>
+		<module>gemini-chatbot-service</module>
+		<module>search-summarize-assistant</module>
+    </modules>
+</project>
